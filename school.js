@@ -207,3 +207,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
     ["urban", "도시과학대학", "College of Urban Science", "도시과학대학", null, 3.5],
     ["bio", "바이오컴플렉스", "Bio Complex", "바이오컴플렉스", null, 3.5]
   ] }, window.SCHOOL.shuttle || {});
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["짜장면", "Jajangmyeon", "🍜", 1.16, 120], ["쫄면", "Chewy spicy noodles", "🌶️", 1.18, 100]];
