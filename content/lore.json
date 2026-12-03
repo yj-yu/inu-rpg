@@ -1,0 +1,94 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {
+   "t": "송도는 바닷바람이 세요. 겨울엔 진짜 단단히 입고 와야 해요.",
+   "en": "The sea wind in Songdo is strong. Bundle up for real in winter."
+  },
+  {
+   "t": "해안전망공원에서 보는 서해 노을은 꼭 한 번 보세요.",
+   "en": "You have to see a West Sea sunset from the seaside viewpoint park at least once."
+  },
+  {
+   "t": "건물을 다 번호로 불러요. 처음엔 몇 호관인지 외우느라 바빴어요.",
+   "en": "Every building goes by number. At first I was busy memorizing them all."
+  },
+  {
+   "t": "인천대입구역에서 내리면 학교까지 금방이에요. 지각 핑계가 안 통해요.",
+   "en": "From Incheon Nat'l Univ. Station it's a short walk. No excuse for being late."
+  },
+  {
+   "t": "마스코트 이름이 횃불이예요. 시험 기간엔 저도 불태워요.",
+   "en": "Our mascot is Hwaetbuli, the torch. During exams I burn bright too."
+  },
+  {
+   "t": "슬로건이 'INspiring U'래요. 오늘은 누가 저 좀 깨워 줬으면 해요.",
+   "en": "The slogan is 'INspiring U.' Today I'd like someone to wake me up."
+  },
+  {
+   "t": "학교 색이 인천 바다를 닮은 파랑이래요. 송도랑 잘 어울려요.",
+   "en": "The school color is a blue like Incheon's sea. It suits Songdo."
+  },
+  {
+   "t": "예전엔 제물포에도 캠퍼스가 있었대요. 2015년부터 다 송도에 모였대요.",
+   "en": "There used to be a campus in Jemulpo too. Since 2015 everything is in Songdo."
+  },
+  {
+   "t": "창밖으로 송도 빌딩 숲이 보여서 가끔 다른 나라 같아요.",
+   "en": "With Songdo's towers outside the window, it sometimes feels like another country."
+  },
+  {
+   "t": "공강엔 학산지 둘레를 한 바퀴 걸어요.",
+   "en": "On free periods I take a lap around Haksan Pond."
+  },
+  {
+   "t": "1979년에 인천공과대학으로 시작했대요. 지금이랑 이름이 꽤 달라요.",
+   "en": "It started in 1979 as Incheon College of Technology. Quite a different name."
+  },
+  {
+   "t": "축제 주간엔 캠퍼스의 밤이 유난히 길어요.",
+   "en": "During festival week, campus nights run long."
+  },
+  {
+   "t": "휘장에 Veritas랑 Libertas가 새겨져 있대요. 진리와 자유, 오늘은 자유 쪽으로요.",
+   "en": "The crest says Veritas and Libertas. Truth and freedom. Today I'm leaning toward freedom."
+  }
+ ],
+ "near": [
+  {
+   "rx": "학산도서관",
+   "t": "학산도서관 창가 자리는 시험 기간에 정말 귀해요.",
+   "en": "Window seats in Haksan Library are precious during exams."
+  },
+  {
+   "rx": "대학본부",
+   "t": "1호관이 대학본부예요. 번호 외우기는 여기서 시작하면 돼요.",
+   "en": "Building 1 is the University Headquarters. Start your number memorizing here."
+  },
+  {
+   "rx": "학생회관",
+   "t": "학생회관에서 밥 먹고 나면 바로 졸음이 와요.",
+   "en": "After eating at the Student Union, sleep hits immediately."
+  },
+  {
+   "rx": "기숙사",
+   "t": "기숙사 창문으로 바다 쪽 하늘이 보이면 하루가 괜찮아요.",
+   "en": "When I can see the sky over the sea from the dorm window, the day is fine."
+  },
+  {
+   "rx": "스포츠센터|체육관",
+   "t": "운동하고 나와서 바닷바람 맞으면 상쾌해요.",
+   "en": "Stepping out of a workout into the sea breeze feels great."
+  },
+  {
+   "rx": "공중보행로",
+   "t": "공중보행로로 다니면 비 오는 날 덜 젖어요.",
+   "en": "Taking the skywalk keeps you a bit drier on rainy days."
+  },
+  {
+   "rx": "컨벤션센터",
+   "t": "행사 있는 날엔 컨벤션센터 앞이 정장 입은 사람들로 붐벼요.",
+   "en": "On event days, the Convention Center entrance fills up with people in suits."
+  }
+ ]
+}
