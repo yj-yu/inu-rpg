@@ -90,5 +90,132 @@
    "t": "행사 있는 날엔 컨벤션센터 앞이 정장 입은 사람들로 붐벼요.",
    "en": "On event days, the Convention Center entrance fills up with people in suits."
   }
+ ],
+ "seasons": [
+  {
+   "id": "start",
+   "months": [
+    3
+   ],
+   "icon": "🎒",
+   "t": "개강과 새내기",
+   "en": "Semester start",
+   "hint": "학생회관에서 동아리 부스 둘러보기",
+   "hintEn": "Look around the club booths at the Student Union",
+   "rx": "학생회관",
+   "xp": 50,
+   "say": "새내기들이 호관 번호 외우느라 지도 앱을 놓지 못해요.",
+   "sayEn": "Freshmen can't put down the map app while memorizing building numbers."
+  },
+  {
+   "id": "mid",
+   "months": [
+    4,
+    10
+   ],
+   "icon": "📝",
+   "t": "중간고사",
+   "en": "Midterms",
+   "hint": "학산도서관 자리 하나 맡기",
+   "hintEn": "Claim a seat at Haksan Library",
+   "rx": "학산도서관",
+   "xp": 60,
+   "say": "중간고사 주간엔 공중보행로에서도 단어장 넘기는 사람이 보여요.",
+   "sayEn": "During midterms you see people flipping vocab cards even on the skywalk."
+  },
+  {
+   "id": "fest",
+   "months": [
+    5
+   ],
+   "icon": "🎉",
+   "t": "축제 주간",
+   "en": "Festival week",
+   "hint": "강당 및 공연장 쪽 무대 구경 가기",
+   "hintEn": "Check out the stage by the auditorium",
+   "rx": "강당 및 공연장",
+   "xp": 60,
+   "say": "축제 주간이라 해 질 무렵부터 바닷바람에 음악이 섞여 와요.",
+   "sayEn": "Festival week: from sunset, the sea breeze carries music."
+  },
+  {
+   "id": "final",
+   "months": [
+    6,
+    12
+   ],
+   "icon": "📚",
+   "t": "기말고사",
+   "en": "Finals",
+   "hint": "강의동 빈 강의실에서 마무리 정리",
+   "hintEn": "Wrap up your review in an empty lecture room",
+   "kind": "lecture",
+   "xp": 60,
+   "say": "기말 끝나면 해안전망공원에서 노을 보기로 했어요.",
+   "sayEn": "After finals we're watching the sunset at the coastal park."
+  },
+  {
+   "id": "summer",
+   "months": [
+    7,
+    8
+   ],
+   "icon": "☀️",
+   "t": "여름방학",
+   "en": "Summer break",
+   "hint": "스포츠센터에서 땀 한번 빼기",
+   "hintEn": "Work up a sweat at the Sports Center",
+   "rx": "스포츠센터",
+   "xp": 50,
+   "say": "방학이라 기숙사 복도가 조용해서 제 발소리가 제일 커요.",
+   "sayEn": "It's break, so the dorm hallway is quiet and my footsteps are the loudest thing."
+  },
+  {
+   "id": "sem2",
+   "months": [
+    9
+   ],
+   "icon": "🗓️",
+   "t": "2학기 개강",
+   "en": "Fall semester begins",
+   "hint": "대학본부 1호관에 들러 서류 확인",
+   "hintEn": "Check paperwork at Bldg 1, the University Headquarters",
+   "rx": "대학본부",
+   "xp": 50,
+   "say": "2학기 첫날 인천대입구역 출구가 다시 사람으로 꽉 찼어요.",
+   "sayEn": "On the first day of fall the station exit by campus filled right back up."
+  },
+  {
+   "id": "sunset",
+   "months": [
+    11
+   ],
+   "icon": "🌅",
+   "t": "가을 노을",
+   "en": "Autumn sunset",
+   "hint": "기숙사 들렀다가 바다 쪽 하늘 보기",
+   "hintEn": "Stop by the dorms and look at the sky over the sea",
+   "kind": "dorm",
+   "xp": 60,
+   "say": "가을 노을은 수업 끝나는 시간이랑 딱 맞아서 좋아요.",
+   "sayEn": "Autumn sunsets line up perfectly with the end of class."
+  },
+  {
+   "id": "winter",
+   "months": [
+    12,
+    1,
+    2
+   ],
+   "icon": "❄️",
+   "t": "겨울방학과 졸업",
+   "en": "Winter break and graduation",
+   "hint": "컨벤션센터 앞 졸업 사진 구경하기",
+   "hintEn": "Watch graduation photos outside the Convention Center",
+   "rx": "컨벤션센터",
+   "xp": 50,
+   "say": "송도 겨울바람은 건물 사이로 지나가면서 더 세져요.",
+   "sayEn": "Songdo's winter wind gets stronger squeezing between the buildings."
+  }
  ]
 }
