@@ -1,0 +1,290 @@
+{
+ "note": "인천대 송도캠퍼스 명소와 역할 길. 명소 좌표는 campus.json 이름(area)이나 종류(area_t)로 찾는다. 실존 인물 이름 금지.",
+ "spots": [
+  {
+   "id": "gate",
+   "n": "정문",
+   "r": 24,
+   "d": "아카데미로에서 캠퍼스로 들어서는 문. 바로 앞에 1호관 대학본부가 보인다.",
+   "en": {
+    "n": "Main Gate",
+    "d": "The gate off Academy-ro. Bldg 1, the Administration Building, is right ahead."
+   },
+   "c": [
+    205,
+    -300
+   ]
+  },
+  {
+   "id": "pond",
+   "n": "학산지",
+   "r": 30,
+   "d": "게스트하우스와 29호관 사이 물가. 벤치는 늘 누군가 차지하고 있다.",
+   "en": {
+    "n": "Haksanji Pond",
+    "d": "Water between the Guest House and Bldg 29. Someone always has the benches."
+   },
+   "c": [
+    -109,
+    240
+   ],
+   "area": "학산지"
+  },
+  {
+   "id": "field",
+   "n": "대운동장",
+   "r": 45,
+   "d": "체육대회 날이면 학과 깃발이 줄지어 서는 운동장. 너머로 송도 고층 빌딩이 보인다.",
+   "en": {
+    "n": "Main Field",
+    "d": "On sports day, department flags line up along this field. Songdo towers rise beyond it."
+   },
+   "c": [
+    -132,
+    -223
+   ],
+   "area_t": "stadium"
+  },
+  {
+   "id": "park",
+   "n": "정문 잔디밭",
+   "r": 30,
+   "d": "정문 옆 풀밭. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "en": {
+    "n": "Front Lawn",
+    "d": "The grass by the main gate. A good place for a short lie-down after lunch."
+   },
+   "c": [
+    49,
+    -286
+   ],
+   "area_t": "grassland"
+  },
+  {
+   "id": "sunset",
+   "n": "낙조광장",
+   "r": 35,
+   "d": "캠퍼스 남서쪽 바닷가 공원. 해 질 녘 서해 노을을 보러 오는 사람이 많다.",
+   "en": {
+    "n": "Sunset Plaza",
+    "d": "A seaside park southwest of campus. People come at dusk for the Yellow Sea sunset."
+   },
+   "c": [
+    -397,
+    334
+   ],
+   "area": "해안전망공원(낙조광장)"
+  }
+ ],
+ "roles": [
+  {
+   "id": "fresh",
+   "icon": "🎒",
+   "n": "새내기",
+   "d": "입학 첫 주. 인천대 캠퍼스를 익힌다.",
+   "color": "#1a5fb4",
+   "xp": 150,
+   "en": {
+    "n": "Freshman",
+    "d": "Your first week. Learn the INU campus."
+   },
+   "steps": [
+    {
+     "t": "정문에서 출발하기",
+     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "en": {
+      "t": "Start at the Main Gate",
+      "say": "First week of school. Today you try walking without a map app."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "1호관 대학본부에서 학생증 받기(E)",
+     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "en": {
+      "t": "Pick up your student ID at Bldg 1 (E)",
+      "say": "The line is long. The staff check each photo with a smile."
+     },
+     "b": "대학본부"
+    },
+    {
+     "t": "학산도서관 열람실 자리 찾기(E)",
+     "say": "시험 기간도 아닌데 창가 자리는 벌써 찼다. 다음엔 조금 일찍 오자.",
+     "en": {
+      "t": "Find a seat in Haksan Library (E)",
+      "say": "It is not even exam season and the window seats are taken. Come earlier next time."
+     },
+     "b": "학산도서관"
+    },
+    {
+     "t": "학산지에서 잠깐 쉬기",
+     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
+     "en": {
+      "t": "Take a break at Haksanji Pond",
+      "say": "On a bench you flip through the club flyers you collected."
+     },
+     "spot": "pond"
+    },
+    {
+     "t": "학생회관에서 동기 만나기(E)",
+     "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
+     "en": {
+      "t": "Meet classmates at the Students' Hall (E)",
+      "say": "New faces, same classes. You trade names."
+     },
+     "b": "학생회관"
+    }
+   ]
+  },
+  {
+   "id": "grad",
+   "icon": "🔬",
+   "n": "대학원생",
+   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
+   "color": "#5b3f8c",
+   "xp": 160,
+   "en": {
+    "n": "Grad Student",
+    "d": "Thesis deadline week. Back and forth between lab and library."
+   },
+   "steps": [
+    {
+     "t": "정문에서 출근하기",
+     "say": "아침 셔틀에서 내린 학부생들 사이로 연구실 열쇠를 꺼낸다.",
+     "en": {
+      "t": "Clock in at the Main Gate",
+      "say": "You fish out the lab key among undergrads stepping off the morning bus."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "7호관 연구실에서 실험 돌려 두기(E)",
+     "say": "돌려 둔 실험이 끝나려면 세 시간. 그동안 논문 한 편을 읽기로 한다.",
+     "en": {
+      "t": "Start a run in the Bldg 7 lab (E)",
+      "say": "Three hours until the run finishes. You decide to read one paper meanwhile."
+     },
+     "b": "정보기술대학"
+    },
+    {
+     "t": "27호관 공동 장비 예약 확인(E)",
+     "say": "장비 담당 선생님이 예약표를 보여 준다. 덕분에 오늘 측정은 순조롭다.",
+     "en": {
+      "t": "Check the shared equipment booking in Bldg 27 (E)",
+      "say": "The equipment manager shows you the schedule. Today's measurements go smoothly thanks to them."
+     },
+     "b": "제2공동실험실습관"
+    },
+    {
+     "t": "낙조광장에서 머리 식히기",
+     "say": "바다 쪽으로 해가 진다. 오늘 결과가 조금 더 나아 보인다.",
+     "en": {
+      "t": "Clear your head at Sunset Plaza",
+      "say": "The sun sets over the water. Today's results look a little better."
+     },
+     "spot": "sunset"
+    }
+   ]
+  },
+  {
+   "id": "staff",
+   "icon": "🗂️",
+   "n": "교직원",
+   "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
+   "color": "#2f6f4f",
+   "xp": 150,
+   "en": {
+    "n": "University Staff",
+    "d": "Event day. You keep the school running from behind the scenes."
+   },
+   "steps": [
+    {
+     "t": "대학본부에서 행사 준비 회의(E)",
+     "say": "축제 일정표를 몇 번째 고치는지 모르겠다. 그래도 모두 웃으며 칸을 채운다.",
+     "en": {
+      "t": "Event planning meeting at the Administration Building (E)",
+      "say": "Nobody remembers which revision of the festival schedule this is. Everyone still fills in the boxes with a smile."
+     },
+     "b": "대학본부"
+    },
+    {
+     "t": "정문 안내판 확인",
+     "say": "방문객 안내판의 건물 번호가 새 지도와 맞는지 하나씩 짚어 본다.",
+     "en": {
+      "t": "Check the Main Gate sign",
+      "say": "You check each building number on the visitor sign against the new map."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "복지회관 행사 부스 자리 잡기(E)",
+     "say": "식당 앞 자리가 제일 인기다. 줄이 겹치지 않게 테이프로 선을 긋는다.",
+     "en": {
+      "t": "Lay out booth spots at the Welfare Hall (E)",
+      "say": "The spots by the cafeteria are the most popular. You tape lines so the queues do not tangle."
+     },
+     "b": "복지회관"
+    },
+    {
+     "t": "대운동장 무대 점검",
+     "say": "조명 케이블을 한 바퀴 둘러본다. 밤이 되면 이 운동장이 꽉 찰 것이다.",
+     "en": {
+      "t": "Check the stage on the Main Field",
+      "say": "You walk the lighting cables once. Tonight this field will be packed."
+     },
+     "spot": "field"
+    }
+   ]
+  },
+  {
+   "id": "walker",
+   "icon": "👟",
+   "n": "저녁 산책객",
+   "d": "동네 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
+   "color": "#c0562b",
+   "xp": 140,
+   "en": {
+    "n": "Evening Walker",
+    "d": "A neighbor who loops the campus every evening."
+   },
+   "steps": [
+    {
+     "t": "정문으로 들어서기",
+     "say": "퇴근길에 캠퍼스를 가로질러 바닷가까지 걷기로 한다.",
+     "en": {
+      "t": "Walk in through the Main Gate",
+      "say": "After work you decide to cut across campus to the seaside."
+     },
+     "spot": "gate"
+    },
+    {
+     "t": "학산지 한 바퀴",
+     "say": "물가에 비친 기숙사 불빛이 하나둘 켜진다.",
+     "en": {
+      "t": "Walk around Haksanji Pond",
+      "say": "Dorm lights flicker on one by one in the water."
+     },
+     "spot": "pond"
+    },
+    {
+     "t": "낙조광장에서 노을 보기",
+     "say": "서해 쪽 하늘이 붉다. 송도 빌딩 창문마다 노을이 한 조각씩 걸려 있다.",
+     "en": {
+      "t": "Watch the sunset at Sunset Plaza",
+      "say": "The western sky is red. Every Songdo window holds a piece of it."
+     },
+     "spot": "sunset"
+    },
+    {
+     "t": "대운동장에서 마무리 걷기",
+     "say": "트랙 위로 저녁 운동하는 사람들이 일정한 박자로 돈다.",
+     "en": {
+      "t": "Finish with laps on the Main Field",
+      "say": "Evening joggers circle the track at a steady beat."
+     },
+     "spot": "field"
+    }
+   ]
+  }
+ ]
+}

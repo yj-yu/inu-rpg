@@ -1,0 +1,189 @@
+/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
+   지도는 송도캠퍼스 OSM(관계 19249532). start 는 정문 안쪽 광장, yaw 는 1호관(대학본부)을 보는 쪽(0 = 남쪽, +는 동쪽으로 돈다). */
+window.SCHOOL = {
+ "id": "inu",
+ "short": [
+  "인천대",
+  "INU"
+ ],
+ "full": [
+  "인천대학교",
+  "Incheon National University"
+ ],
+ "campus": [
+  "송도캠퍼스",
+  "Songdo campus"
+ ],
+ "start": [
+  205,
+  -288
+ ],
+ "yaw": -0.12,
+ "titles": [
+  [
+   1,
+   "새내기",
+   "Freshman"
+  ],
+  [
+   3,
+   "캠퍼스 산책러",
+   "Campus Stroller"
+  ],
+  [
+   5,
+   "지도 장인",
+   "Campus Cartographer"
+  ],
+  [
+   8,
+   "연못 벤치 단골",
+   "Pond Bench Regular"
+  ],
+  [
+   12,
+   "도서관 단골",
+   "Library Regular"
+  ],
+  [
+   16,
+   "연구실 야행성",
+   "Lab Night Owl"
+  ],
+  [
+   20,
+   "졸업 프로젝트 생존자",
+   "Capstone Survivor"
+  ],
+  [
+   25,
+   "캠퍼스 안내자",
+   "Campus Guide"
+  ],
+  [
+   30,
+   "인천대 전설",
+   "INU Legend"
+  ]
+ ],
+ "quests": [
+  {
+   "id": "front",
+   "t": [
+    "정문 앞 세 동(대학본부, 홍보관, 교수회관) 둘러보기",
+    "Tour the three buildings by the main gate"
+   ],
+   "rx": "대학본부|홍보관|교수회관",
+   "goal": 3,
+   "xp": 80
+  },
+  {
+   "id": "lib",
+   "t": [
+    "학산도서관 찾아가기",
+    "Visit Haksan Library"
+   ],
+   "kind": "library",
+   "goal": 1,
+   "xp": 50
+  },
+  {
+   "id": "biz",
+   "t": [
+    "14호관 세 날개 모두 들르기",
+    "Visit all three wings of Bldg 14"
+   ],
+   "rx": "글로벌정경대학|동북아경제통상대학|물류대학원",
+   "goal": 3,
+   "xp": 90
+  },
+  {
+   "id": "eng",
+   "t": [
+    "남쪽 공대 라인 네 곳(정보기술, 공과, 도시과학, 생명과학)",
+    "Southern engineering row: four colleges"
+   ],
+   "rx": "정보기술대학|공과대학|도시과학대학|생명과학대학",
+   "goal": 4,
+   "xp": 110
+  },
+  {
+   "id": "lab",
+   "t": [
+    "공동실험실습관 두 곳 둘러보기",
+    "Visit both shared lab buildings"
+   ],
+   "kind": "lab",
+   "goal": 2,
+   "xp": 80
+  },
+  {
+   "id": "food",
+   "t": [
+    "복지회관과 간식 가게 찾기",
+    "Find the Welfare Hall and a snack stand"
+   ],
+   "kind": "food",
+   "goal": 2,
+   "xp": 60
+  },
+  {
+   "id": "club",
+   "t": [
+    "학생회관, 체육관, 공연장 들르기",
+    "Drop by the Students' Hall, gym and concert hall"
+   ],
+   "kind": "club",
+   "goal": 3,
+   "xp": 80
+  },
+  {
+   "id": "dorm",
+   "t": [
+    "기숙사와 게스트하우스 세 곳 둘러보기",
+    "Tour three dorms"
+   ],
+   "kind": "dorm",
+   "goal": 3,
+   "xp": 80
+  }
+ ],
+ "testBuilding": "학산도서관"
+};
+document.documentElement.style.setProperty("--c1", "#003b71");
+document.documentElement.style.setProperty("--c2", "#00a3e0");
+/* school-mascot: 학교 색과 상징물(mascot.js, loading.js가 읽는다). 출처는 mascot.source */
+Object.assign(window.SCHOOL, {
+ "colors": {
+  "main": "#003d7c",
+  "accent": "#ffc72c"
+ },
+ "mascot": {
+  "kind": "lion",
+  "body": "#f2c15a",
+  "accent": "#ff7a1a",
+  "name": [
+   "횃불이",
+   "Hwaetbuli"
+  ],
+  "about": [
+   "인천대 횃불이는 불꽃 갈기를 가진 새내기 사자예요. 열정이 넘치지만 잠이 많고 노는 걸 좋아해요.",
+   "Hwaetbuli is INU's freshman lion with a mane of flames, full of passion but fond of naps and fun."
+  ],
+  "lines": [
+   [
+    "하암... 1교시는 너무해요.",
+    "Yawn... first period is too early."
+   ]
+  ],
+  "source": "https://www.inu.ac.kr/inu/731/subview.do",
+  "emoji": "🦁"
+ }
+});
+
+/* school-landmarks: 대표 랜드마크(campus-landmarks.js가 읽는다). 자리는 OSM 노드와 길, 모양은 공개 자료 설명을 보고 단순화한 것 */
+window.SCHOOL.landmarks = [
+ {"id": "gate", "kind": "gate", "style": "arch", "at": [205, -288], "name": ["인천대학교 정문", "INU Main Gate"], "plate": ["인천대학교", "INCHEON NATIONAL UNIVERSITY"], "about": ["인천대학교 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "INU Main Gate. Plenty of people pass under the school sign every day."]},
+ {"id": "tower", "kind": "clocktower", "at": [288, -104], "name": ["전망타워", "Observation Tower"], "about": ["송도 바다와 도심이 한눈에 보이는 전망타워.", "The observation tower with views of the Songdo waterfront and skyline."], "faces": false, "h": 26, "r": 3, "cap": "flat", "color": "#cfd8e3"},
+ {"id": "mascot", "kind": "animal", "at": [215, -235]}
+];
