@@ -10,3 +10,9 @@
 | 1979년 12월 인천대학 개명, 1988년 종합대학교, 2007년 4월 송도 착공, 2009년 7월 준공, 2010년 인천전문대학 통합, 2015년 제물포 학부 종료와 송도 집결, 학산도서관 | 한국어 위키백과 「인천대학교」 https://ko.wikipedia.org/wiki/인천대학교 , 영어 위키백과 https://en.wikipedia.org/wiki/Incheon_National_University |
 | 마스코트 횃불이(Hwaetbuli), 슬로건 INspiring U | 학교 공식 영문 누리집 https://inu.ac.kr/inuengl/14139/subview , https://inu.ac.kr/inuengl/14137/subview |
 | 인천대입구역 2009년 6월 1일 개통, 학교로 이어지는 출구 | 영어 위키백과 https://en.wikipedia.org/wiki/Incheon_National_University_station |
+
+## 학교 상식 더한 출처 (2026-12-03, 두 번째)
+
+| 내용 | 출처 |
+| --- | --- |
+| 휘장(횃불, Veritas와 Libertas 방패, 월계수), 상징 색 파랑과 주황, 단과대학 11개 | 학교 안내 책자 2023 https://german.inu.ac.kr/sites/inu/files/2023_prospectus_new.pdf |
