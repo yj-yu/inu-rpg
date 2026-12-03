@@ -40,9 +40,8 @@
       { id: "first", t: L("첫 건물 찾기", "Find your first building"), list: inside, goal: 1, xp: 30 },
       ...own,
       { id: "all20", t: L("건물 20곳 발견", "Discover 20 buildings"), list: inside, goal: 20, xp: 200 },
-      // 건물이 적은 캠퍼스는 있는 만큼만(목표가 건물 수보다 크면 깰 수 없다)
-      { id: "all40", t: L(`캠퍼스 건물 ${Math.min(40, inside.length)}곳 발견`, `Discover ${Math.min(40, inside.length)} campus buildings`), list: inside, goal: Math.min(40, inside.length), xp: 400 },
-      ...(inside.length > 40 ? [{ id: "all80", t: L(`캠퍼스 건물 ${Math.min(80, inside.length)}곳 발견`, `Discover ${Math.min(80, inside.length)} campus buildings`), list: inside, goal: Math.min(80, inside.length), xp: 800 }] : [])
+      // 건물이 적은 캠퍼스는 있는 만큼만(목표가 건물 수보다 크면 깰 수 없다). school.js allGoals로 바꿀 수 있다
+      ...[...new Set((window.SCHOOL.allGoals || [40, 80]).map(g => Math.min(g, inside.length)))].filter(g => g >= 5).map((g, i) => ({ id: "all" + g, t: L(`캠퍼스 건물 ${g}곳 발견`, `Discover ${g} campus buildings`), list: inside, goal: g, xp: 400 * (i + 1) }))
     ].filter(q => q.list.length >= q.goal);
     R.progress = q => q.list.filter(B => S.seen[bkey(B)]).length;
     R.current = () => Q.find(q => !S.done[q.id]) || null;

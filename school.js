@@ -187,3 +187,13 @@ window.SCHOOL.landmarks = [
  {"id": "tower", "kind": "clocktower", "at": [288, -104], "name": ["전망타워", "Observation Tower"], "about": ["송도 바다와 도심이 한눈에 보이는 전망타워.", "The observation tower with views of the Songdo waterfront and skyline."], "faces": false, "h": 26, "r": 3, "cap": "flat", "color": "#cfd8e3"},
  {"id": "mascot", "kind": "animal", "at": [215, -235]}
 ];
+
+/* 교내 셔틀(공용 school-routes.js): loop는 campus-traffic.js 의 고리 이름, stops는 [id, 한국어, English, 건물 이름, 건물이 없을 때 [x, z], 길에서 물러설 거리] */
+window.SCHOOL.shuttle = Object.assign({ loop: "east", stops: [
+    ["nat", "자연과학대학", "College of Natural Sciences", "자연과학대학", null, 3.5],
+    ["lib", "학산도서관", "Haksan Library", "학산도서관", null, 3.5],
+    ["it", "정보기술대학", "College of IT", "정보기술대학", null, 3.5],
+    ["eng", "공과대학", "College of Engineering", "공과대학", null, 3.5],
+    ["urban", "도시과학대학", "College of Urban Science", "도시과학대학", null, 3.5],
+    ["bio", "바이오컴플렉스", "Bio Complex", "바이오컴플렉스", null, 3.5]
+  ] }, window.SCHOOL.shuttle || {});
