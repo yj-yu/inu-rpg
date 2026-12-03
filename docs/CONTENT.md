@@ -7,3 +7,6 @@
 | 위치, 1979 개교(인천공과대학), 1994 시립, 2009 송도 이전, 2013 국립대학법인 | 위키백과 「Incheon National University」, 학교 영문 연혁 https://inu.ac.kr/inuengl/14109/subview |
 | 건물 이름과 번호(1~41호관), 학산지, 해안전망공원(낙조광장), 길 | OpenStreetMap(관계 19249532 인천대학교 송도캠퍼스), © OpenStreetMap contributors (ODbL) |
 | 영어 건물 이름 | OSM name:en, 없거나 틀린 것은 tools/site.json overrides 에서 고침 |
+| 1979년 12월 인천대학 개명, 1988년 종합대학교, 2007년 4월 송도 착공, 2009년 7월 준공, 2010년 인천전문대학 통합, 2015년 제물포 학부 종료와 송도 집결, 학산도서관 | 한국어 위키백과 「인천대학교」 https://ko.wikipedia.org/wiki/인천대학교 , 영어 위키백과 https://en.wikipedia.org/wiki/Incheon_National_University |
+| 마스코트 횃불이(Hwaetbuli), 슬로건 INspiring U | 학교 공식 영문 누리집 https://inu.ac.kr/inuengl/14139/subview , https://inu.ac.kr/inuengl/14137/subview |
+| 인천대입구역 2009년 6월 1일 개통, 학교로 이어지는 출구 | 영어 위키백과 https://en.wikipedia.org/wiki/Incheon_National_University_station |
