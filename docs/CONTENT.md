@@ -16,3 +16,4 @@
 | 내용 | 출처 |
 | --- | --- |
 | 휘장(횃불, Veritas와 Libertas 방패, 월계수), 상징 색 파랑과 주황, 단과대학 11개 | 학교 안내 책자 2023 https://german.inu.ac.kr/sites/inu/files/2023_prospectus_new.pdf |
+| 2026년 대동제(5월 6~8일, 송도캠퍼스), 게임 속 이달의 행사 | https://www.inu.ac.kr/bbs/ui/642/423478/artclView |
