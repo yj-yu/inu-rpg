@@ -1,0 +1,144 @@
+{
+ "note": "학교 이야기 길과 명물 찾기(campus-tales.js). 공개 자료로 확인한 내용만, 실존 인물 이름 금지. 출처 docs/CONTENT.md 「이야기 길」.",
+ "trails": [
+  {
+   "id": "hogwan",
+   "icon": "🔢",
+   "n": "1호관부터 41호관까지",
+   "intro": "인천대에서는 건물을 번호로 부른다. 새내기의 첫 시험은 몇 호관이 어디 있는지 외우는 일이다. 1호관에서 출발해 41호관까지 번호 순례를 떠나 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {"near": "^대학본부$"},
+     "n": "1호관 대학본부",
+     "t": "번호 외우기는 여기서 시작한다. 정문으로 들어오면 가장 먼저 보이는 건물이 1호관이다. 첫 번호는 쉽다.",
+     "en": {"n": "Bldg 1, Administration", "t": "Memorizing numbers starts here. Walk in through the main gate and the first building you see is Bldg 1. The first number is the easy one."}
+    },
+    {
+     "at": {"near": "^학산도서관$"},
+     "n": "학산도서관",
+     "t": "중앙도서관에는 번호보다 이름이 먼저 붙었다. 학산도서관. 창가 자리는 시험 기간에 번호표보다 구하기 어렵다.",
+     "en": {"n": "Haksan Library", "t": "The central library is known by name before number: Haksan Library. Window seats here are harder to get in exam season than any number."}
+    },
+    {
+     "at": {"near": "^학생회관$"},
+     "n": "학생회관",
+     "t": "밥 먹을 데를 물으면 다들 건물 번호부터 댄다. 몇 호관 식당이라고 말하는 게 여기선 자연스럽다.",
+     "en": {"n": "Student Center", "t": "Ask where to eat and people answer with a building number. Saying the cafeteria in Bldg so-and-so is perfectly normal here."}
+    },
+    {
+     "at": {"near": "^공중보행로$"},
+     "n": "공중보행로",
+     "t": "건물 사이를 잇는 다리 길. 비 오는 날엔 번호 순례를 우산 없이 이어 갈 수 있다.",
+     "en": {"n": "Skywalk", "t": "A bridge path linking buildings. On rainy days you can continue the number pilgrimage without an umbrella."}
+    },
+    {
+     "at": {"near": "^바이오컴플렉스$"},
+     "n": "41호관 바이오컴플렉스",
+     "t": "번호 순례의 끝. 41호관까지 다 외웠다면 이제 진짜 인천대 사람이다.",
+     "en": {"n": "Bldg 41, Bio Complex", "t": "The end of the number pilgrimage. If you've memorized all the way to Bldg 41, you're officially INU."}
+    }
+   ],
+   "quiz": {
+    "q": "41호관은 어느 건물일까요?",
+    "o": ["대학본부", "학산도서관", "바이오컴플렉스"],
+    "a": 2,
+    "en": {"q": "Which building is Bldg 41?", "o": ["Administration Building", "Haksan Library", "Bio Complex"]}
+   },
+   "en": {"n": "From Bldg 1 to Bldg 41", "intro": "At INU, buildings go by numbers. A freshman's first exam is learning where each one is. Start at Bldg 1 and make a pilgrimage all the way to Bldg 41."}
+  },
+  {
+   "id": "tosongdo",
+   "icon": "🚚",
+   "n": "도화동에서 송도로",
+   "intro": "1979년 인천공과대학으로 문을 연 학교는 시립대학, 국립대학법인으로 이름을 바꿔 왔고, 캠퍼스도 바닷가 새 땅으로 이사했다. 학교의 이삿짐을 따라가 보자.",
+   "xp": 80,
+   "steps": [
+    {
+     "at": {"spot": "gate"},
+     "n": "정문",
+     "t": "송도캠퍼스 공사는 2007년 4월에 시작해 2009년 7월에 끝났다. 바다를 메운 땅 위에 2년 남짓 만에 학교 하나가 섰다.",
+     "en": {"n": "Main Gate", "t": "Construction of the Songdo campus began in April 2007 and finished in July 2009. A whole school rose on reclaimed land in just over two years."}
+    },
+    {
+     "at": {"near": "^대학본부$"},
+     "n": "대학본부",
+     "t": "1979년 인천공과대학, 그해 12월 인천대학, 1994년 시립, 2013년 국립대학법인. 학교 살림을 맡은 이 건물은 이름표를 여러 번 바꿔 단 학교의 서류를 다 기억한다.",
+     "en": {"n": "Administration Building", "t": "Incheon College of Technology in 1979, Incheon College that December, a city university in 1994, a national university corporation in 2013. This building remembers the paperwork for every name change."}
+    },
+    {
+     "at": {"near": "^홍보관$"},
+     "n": "홍보관",
+     "t": "2010년 인천전문대학과 하나가 되었고, 2015년 가을부터는 제물포에 남아 있던 학부 수업까지 모두 송도로 모였다. 긴 이사가 그때 끝났다.",
+     "en": {"n": "INU Cube", "t": "In 2010 the school merged with Incheon City College, and from fall 2015 even the undergraduate classes left in Jemulpo moved to Songdo. The long move ended then."}
+    },
+    {
+     "at": {"near": "^학산도서관$"},
+     "n": "학산도서관",
+     "t": "휘장에는 진리를 찾는 횃불과 Veritas, Libertas를 새긴 방패가 들어 있다. 학교가 어디로 옮겨 가든 이 두 낱말은 같이 왔다.",
+     "en": {"n": "Haksan Library", "t": "The emblem holds a torch searching for truth and a shield inscribed Veritas and Libertas. Wherever the school moved, those two words came along."}
+    }
+   ],
+   "quiz": {
+    "q": "인천대가 송도 새 캠퍼스로 옮긴 해는?",
+    "o": ["1994년", "2009년", "2015년"],
+    "a": 1,
+    "en": {"q": "In what year did INU move to its new Songdo campus?", "o": ["1994", "2009", "2015"]}
+   },
+   "en": {"n": "From Dohwa-dong to Songdo", "intro": "The school opened in 1979 as Incheon College of Technology, changed its name as a city university and then a national university corporation, and moved to new land by the sea. Follow the moving boxes."}
+  },
+  {
+   "id": "seawind",
+   "icon": "🌅",
+   "n": "오션뷰 캠퍼스 산책",
+   "intro": "학교가 스스로 자랑하는 것 하나가 평지와 오션뷰다. 연못에서 출발해 운동장을 지나 서해 노을이 보이는 바닷가까지 걸어 보자. 바람이 세니 옷은 단단히.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {"area": "^학산지$", "spot": "pond"},
+     "n": "학산지",
+     "t": "공강 시간에 한 바퀴 도는 사람이 많은 연못. 물가 벤치는 늘 누군가 먼저 앉아 있다.",
+     "en": {"n": "Haksanji Pond", "t": "A pond many people circle between classes. The benches by the water are always taken by someone first."}
+    },
+    {
+     "at": {"spot": "field"},
+     "n": "대운동장",
+     "t": "체육대회 날이면 학과 깃발이 줄지어 선다. 고개를 들면 송도 고층 빌딩이 병풍처럼 둘러 있어서 가끔 다른 나라 같다.",
+     "en": {"n": "Main Field", "t": "On sports day, department flags line up here. Look up and Songdo's high rises stand around like a folding screen. Sometimes it feels like another country."}
+    },
+    {
+     "at": {"near": "^제1기숙사$"},
+     "n": "기숙사",
+     "t": "창문으로 바다 쪽 하늘이 보이면 그날은 괜찮은 날이다. 송도 바닷바람은 겨울에 특히 맵다.",
+     "en": {"n": "Dormitory", "t": "If you can see the sky over the sea from your window, it's a decent day. The Songdo sea wind bites hardest in winter."}
+    },
+    {
+     "at": {"area": "해안전망공원", "spot": "sunset"},
+     "n": "해안전망공원 낙조광장",
+     "t": "캠퍼스 남서쪽 끝은 바다에 닿는다. 해 질 녘 여기서 보는 서해 노을이 이 학교 오션뷰의 마지막 장면이다.",
+     "en": {"n": "Coastal Observation Park", "t": "The campus's southwest edge touches the sea. The West Sea sunset from here at dusk is the final scene of this school's ocean view."}
+    }
+   ],
+   "quiz": {
+    "q": "인천대 해안전망공원에서 해 질 녘 볼 수 있는 것은?",
+    "o": ["동해 일출", "서해 노을", "한강 야경"],
+    "a": 1,
+    "en": {"q": "What can you see at dusk from INU's Coastal Observation Park?", "o": ["An East Sea sunrise", "A West Sea sunset", "The Han River at night"]}
+   },
+   "en": {"n": "Ocean View Campus Walk", "intro": "Two things the school proudly lists are flat ground and an ocean view. Start at the pond, cross the field, and walk to the shore where the West Sea sunset shows. Dress warmly, the wind is strong."}
+  }
+ ],
+ "finds": [
+  {"id": "flamemane", "icon": "🔥", "n": "횃불이 갈기 한 가닥", "d": "불꽃 갈기를 가진 새내기 사자 횃불이가 낮잠 자다 흘린 갈기.", "at": {"c": [215, -235]}, "en": {"n": "Strand of Hwaetbuli's mane", "d": "Shed by Hwaetbuli, the freshman lion with a flaming mane, during a nap."}},
+  {"id": "hakjam", "icon": "🧥", "n": "파란 학잠 단추", "d": "대학본부 앞에서 횃불이 인형을 들고 챌린지 춤을 추던 날 떨어진 단추. 그 영상은 재학생 수의 스무 배 넘게 재생됐다.", "at": {"near": "^대학본부$"}, "en": {"n": "Blue varsity jacket button", "d": "Fell off on the day students danced a challenge with a Hwaetbuli plush in front of the Administration Building. That clip got over twenty times as many views as there are students."}},
+  {"id": "plate41", "icon": "🔢", "n": "41호관 번호판", "d": "번호 순례 마지막 건물의 번호판. 다 모으면 길을 안 잃는다는 말이 있다.", "at": {"near": "^바이오컴플렉스$"}, "en": {"n": "Bldg 41 number plate", "d": "The number plate of the last building on the pilgrimage. They say collect them all and you'll never get lost."}},
+  {"id": "veritas", "icon": "🛡️", "n": "Veritas 방패 배지", "d": "휘장 속 방패를 본뜬 배지. 진리와 자유가 새겨져 있다.", "at": {"near": "^학산도서관$"}, "en": {"n": "Veritas shield badge", "d": "A badge shaped like the shield on the emblem, inscribed with truth and liberty."}},
+  {"id": "sunsetcard", "icon": "🌇", "n": "서해 노을 엽서", "d": "낙조광장에서 찍은 노을 사진으로 만든 엽서.", "at": {"spot": "sunset", "area": "해안전망공원"}, "en": {"n": "West Sea sunset postcard", "d": "A postcard made from a sunset photo taken at the shoreline park."}},
+  {"id": "line1ticket", "icon": "🚇", "n": "인천대입구역 승차권", "d": "2009년 6월 문을 연 역. 학교까지 금방이라 지각 핑계로는 못 쓴다.", "at": {"spot": "gate"}, "en": {"n": "INU Station ticket", "d": "The station opened in June 2009. It's so close to campus that it doesn't work as an excuse for being late."}},
+  {"id": "mealticket", "icon": "🍱", "n": "학생식당 식권", "d": "몇 호관 식당으로 갈지 정하는 게 오늘의 가장 큰 고민.", "at": {"poi": "^학생식당$", "near": "^학생회관$"}, "en": {"n": "Cafeteria meal ticket", "d": "Deciding which numbered building's cafeteria to visit is the biggest decision of the day."}},
+  {"id": "pebble", "icon": "🪨", "n": "학산지 조약돌", "d": "연못 둘레를 걷다 주운 매끈한 돌.", "at": {"area": "^학산지$"}, "en": {"n": "Haksanji pebble", "d": "A smooth stone picked up while walking around the pond."}},
+  {"id": "scarf", "icon": "🧣", "n": "바닷바람 목도리", "d": "송도 겨울 바람 대비용. 기숙사 문 앞에 꼭 하나씩 걸려 있다.", "at": {"near": "^제2기숙사$"}, "en": {"n": "Sea wind scarf", "d": "For Songdo's winter wind. There's always one hanging by a dorm door."}},
+  {"id": "deptflag", "icon": "🚩", "n": "체육대회 학과 깃발", "d": "체육대회가 끝난 운동장에 남은 작은 깃발.", "at": {"spot": "field"}, "en": {"n": "Sports day department flag", "d": "A small flag left on the field after sports day."}},
+  {"id": "orangesun", "icon": "🟠", "n": "주황 해 조각", "d": "글자 로고에 쓰는 주황은 떠오르는 해를 뜻한다. 바다색 파랑 옆에서 더 밝다.", "at": {"spot": "park"}, "en": {"n": "Piece of orange sun", "d": "The orange in the wordmark stands for a rising sun. It looks brighter next to the sea blue."}}
+ ]
+}

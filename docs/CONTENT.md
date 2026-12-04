@@ -17,3 +17,7 @@
 | --- | --- |
 | 휘장(횃불, Veritas와 Libertas 방패, 월계수), 상징 색 파랑과 주황, 단과대학 11개 | 학교 안내 책자 2023 https://german.inu.ac.kr/sites/inu/files/2023_prospectus_new.pdf |
 | 2026년 대동제(5월 6~8일, 송도캠퍼스), 게임 속 이달의 행사 | https://www.inu.ac.kr/bbs/ui/642/423478/artclView |
+
+## 이야기 길(tales.json)
+- 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(건물 번호 1~41호관, 1979 개교와 이름 변화, 2007~2009 송도 공사, 2010 통합, 2015 송도 집결, 휘장, 상징 색, 인천대입구역, 학산지, 해안전망공원)와 lore.json 소재를 다시 엮었다.
+- 대학본부 앞 횃불이 인형 챌린지 영상, 파란 학잠, 평지와 오션뷰를 학교 장점으로 꼽음: 경인일보 https://www.kyeongin.com/article/1763884
