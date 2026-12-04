@@ -140,5 +140,136 @@
   {"id": "scarf", "icon": "🧣", "n": "바닷바람 목도리", "d": "송도 겨울 바람 대비용. 기숙사 문 앞에 꼭 하나씩 걸려 있다.", "at": {"near": "^제2기숙사$"}, "en": {"n": "Sea wind scarf", "d": "For Songdo's winter wind. There's always one hanging by a dorm door."}},
   {"id": "deptflag", "icon": "🚩", "n": "체육대회 학과 깃발", "d": "체육대회가 끝난 운동장에 남은 작은 깃발.", "at": {"spot": "field"}, "en": {"n": "Sports day department flag", "d": "A small flag left on the field after sports day."}},
   {"id": "orangesun", "icon": "🟠", "n": "주황 해 조각", "d": "글자 로고에 쓰는 주황은 떠오르는 해를 뜻한다. 바다색 파랑 옆에서 더 밝다.", "at": {"spot": "park"}, "en": {"n": "Piece of orange sun", "d": "The orange in the wordmark stands for a rising sun. It looks brighter next to the sea blue."}}
+ ],
+ "folks": [
+  {
+   "id": "numberfresh",
+   "icon": "🔢",
+   "n": "번호 외우는 새내기",
+   "role": "건물 번호를 단어장처럼 외우고 다니는 1학년",
+   "at": {
+    "near": "^학생회관$"
+   },
+   "trail": "hogwan",
+   "find": "mealticket",
+   "lines": [
+    "저 아직 건물 번호 외우는 중이에요. 1호관이 대학본부라는 것만은 확실해요.",
+    "밥 어디서 먹냐고 물으면 선배들이 몇 호관 식당이라고 해서, 처음엔 암호인 줄 알았어요.",
+    "41호관 바이오컴플렉스까지 한 번 걸어 보면 다 외워진대요. 같이 가 볼래요?",
+    "아, 식권을 한 장 흘렸는데 혹시 보이면 그냥 쓰세요."
+   ],
+   "en": {
+    "n": "Building-number freshman",
+    "role": "A first-year memorizing building numbers like vocabulary",
+    "lines": [
+     "I'm still memorizing building numbers. The one thing I'm sure of is that Bldg 1 is the University Headquarters.",
+     "When I asked where to eat, seniors answered with building numbers. I thought it was a code at first.",
+     "They say walking all the way to Bldg 41, the Bio Complex, locks them in. Want to come?",
+     "Oh, I dropped a meal ticket. If you see it, go ahead and use it."
+    ]
+   }
+  },
+  {
+   "id": "torchlion",
+   "icon": "🦁",
+   "n": "횃불이 탈 응원단",
+   "role": "불꽃 갈기 사자 탈을 쓰고 행사를 돕는 응원단원",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "find": "hakjam",
+   "lines": [
+    "어흥! 나는 불꽃 갈기를 가진 새내기 사자 횃불이야. 탈 속은 좀 덥지만 괜찮아.",
+    "여기 대학본부 앞에서 챌린지 춤을 춘 적이 있어. 영상이 재학생 수의 스무 배 넘게 재생됐대.",
+    "그날 파란 학잠 단추가 하나 떨어졌는데 아직 못 찾았어. 보이면 챙겨 줘!"
+   ],
+   "en": {
+    "n": "Hwaetbuli mascot cheerleader",
+    "role": "A cheer squad member who helps at events in the flame-maned lion suit",
+    "lines": [
+     "Roar! I'm Hwaetbuli, the freshman lion with a flaming mane. It's a bit hot in here, but I'm fine.",
+     "I once danced a challenge right here in front of the University Headquarters. The video got more than twenty times as many views as we have students.",
+     "A blue varsity jacket button fell off that day and I still haven't found it. Grab it if you see it!"
+    ]
+   }
+  },
+  {
+   "id": "pondneighbor",
+   "icon": "🚶",
+   "n": "학산지 저녁 산책 주민",
+   "role": "저녁마다 연못을 한 바퀴 도는 송도 주민",
+   "at": {
+    "area": "^학산지$",
+    "spot": "pond"
+   },
+   "trail": "seawind",
+   "find": "pebble",
+   "lines": [
+    "송도 사는 사람이에요. 저녁이면 이 연못 한 바퀴 돌러 와요.",
+    "물가 벤치는 늘 학생들이 먼저 앉아 있어서, 나는 그냥 걷는 쪽이 편해요.",
+    "남서쪽 끝 낙조광장까지 가 봐요. 서해 노을은 거기서 보는 게 제일이에요.",
+    "걷다가 매끈한 조약돌 보이면 하나 주워 가요. 손에 쥐면 기분이 좋아져요."
+   ],
+   "en": {
+    "n": "Evening walker at Haksanji",
+    "role": "A Songdo resident who circles the pond every evening",
+    "lines": [
+     "I live in Songdo. In the evening I come for a lap around this pond.",
+     "Students always beat me to the benches, so I'm happier just walking.",
+     "Go to the Sunset Plaza at the southwest edge. That's the best spot for a West Sea sunset.",
+     "If you see a smooth pebble on the way, pick one up. It feels nice in your hand."
+    ]
+   }
+  },
+  {
+   "id": "jemulpoalum",
+   "icon": "📦",
+   "n": "제물포 시절 졸업생",
+   "role": "옛 캠퍼스를 기억하는 동문, 홍보관에 들렀다",
+   "at": {
+    "near": "^홍보관$"
+   },
+   "trail": "tosongdo",
+   "lines": [
+    "내가 다닐 땐 아직 제물포에서 수업 듣는 학부가 있었어.",
+    "2015년 가을에야 전부 송도로 모였지. 긴 이사가 그때 끝난 거야.",
+    "1979년 인천공과대학에서 시작해서 이름표를 몇 번이나 바꿔 달았는지 몰라.",
+    "정문부터 학교 이삿짐 따라 한번 걸어 봐. 꽤 먼 길이야."
+   ],
+   "en": {
+    "n": "Jemulpo-era alum",
+    "role": "An alum who remembers the old campus, visiting the PR Center",
+    "lines": [
+     "When I was a student, some departments still had classes in Jemulpo.",
+     "Everyone finally gathered in Songdo in fall 2015. That's when the long move ended.",
+     "Starting as Incheon Institute of Technology in 1979, this school changed its name tag more times than I can count.",
+     "Start at the main gate and follow the school's moving boxes. It's a long road."
+    ]
+   }
+  },
+  {
+   "id": "flagbearer",
+   "icon": "🚩",
+   "n": "체육대회 깃발 지기",
+   "role": "체육대회 날 학과 깃발을 드는 2학년",
+   "at": {
+    "spot": "field"
+   },
+   "find": "deptflag",
+   "lines": [
+    "체육대회 날엔 이 운동장에 학과 깃발이 줄지어 서요.",
+    "깃발 들고 뛰다 고개를 들면 송도 빌딩들이 병풍처럼 둘러 있어서 딴 나라 같아요.",
+    "끝나고 보니 작은 깃발 하나가 안 보이더라고요. 어디 떨어져 있으면 기념으로 가져가요."
+   ],
+   "en": {
+    "n": "Sports day flag bearer",
+    "role": "A sophomore who carries the department flag on sports day",
+    "lines": [
+     "On sports day, department flags line up across this field.",
+     "When you look up mid-run with a flag, Songdo's towers stand around like a folding screen. Feels like another country.",
+     "Afterward one small flag went missing. If it's lying around, keep it as a souvenir."
+    ]
+   }
+  }
  ]
 }
