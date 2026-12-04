@@ -217,5 +217,70 @@
    "say": "송도 겨울바람은 건물 사이로 지나가면서 더 세져요.",
    "sayEn": "Songdo's winter wind gets stronger squeezing between the buildings."
   }
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {
+    "t": "오늘은 몇 호관이든 한 번에 찾아간다. 길 잃을 일이 없다.",
+    "en": "Whatever building number it is, you find it on the first try today."
+   },
+   {
+    "t": "해안전망공원 노을이 수업 끝나는 시간과 딱 맞는다.",
+    "en": "The sunset at the seaside park lines up exactly with the end of class."
+   },
+   {
+    "t": "학산도서관 창가 자리가 비어 있다. 바다 쪽 하늘이 맑다.",
+    "en": "A window seat at Haksan Library is open, with a clear sky over the sea."
+   },
+   {
+    "t": "인천대입구역 계단을 오를 때 바닷바람이 등을 밀어 준다.",
+    "en": "Climbing the stairs at Incheon Nat'l Univ. Station, the sea breeze pushes you along."
+   },
+   {
+    "t": "학산지를 한 바퀴 돌고 나면 막힌 과제가 풀린다.",
+    "en": "One lap around Haksan Pond and your stuck assignment comes unstuck."
+   },
+   {
+    "t": "공중보행로에서 동기를 만나 점심 메뉴가 저절로 정해진다.",
+    "en": "You meet a classmate on the skywalk and lunch decides itself."
+   }
+  ],
+  "items": [
+   {
+    "i": "🦁",
+    "n": "횃불이 키링",
+    "en": {
+     "n": "Torch lion keyring"
+    }
+   },
+   {
+    "i": "🧥",
+    "n": "파란 학잠",
+    "en": {
+     "n": "Blue school jacket"
+    }
+   },
+   {
+    "i": "🌅",
+    "n": "서해 노을 엽서",
+    "en": {
+     "n": "West Sea sunset postcard"
+    }
+   },
+   {
+    "i": "🧣",
+    "n": "송도 바닷바람 목도리",
+    "en": {
+     "n": "Songdo sea wind scarf"
+    }
+   },
+   {
+    "i": "🍱",
+    "n": "학생식당 식권",
+    "en": {
+     "n": "Cafeteria meal ticket"
+    }
+   }
+  ]
+ }
 }
