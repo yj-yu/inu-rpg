@@ -52,6 +52,22 @@
   {
    "t": "휘장에 Veritas랑 Libertas가 새겨져 있대요. 진리와 자유, 오늘은 자유 쪽으로요.",
    "en": "The crest says Veritas and Libertas. Truth and freedom. Today I'm leaning toward freedom."
+  },
+  {
+   "t": "송도에선 인천공항이 가까워서 여행 가는 친구 배웅도 금방이에요.",
+   "en": "Incheon Airport is close to Songdo, so seeing a friend off on a trip doesn't take long."
+  },
+  {
+   "t": "송도 센트럴파크까지 걸어가서 산책하고 오면 오후 수업이 버틸 만해요.",
+   "en": "A walk to Songdo Central Park makes the afternoon lectures bearable."
+  },
+  {
+   "t": "서해 갯벌 냄새가 바람 따라 오는 날엔 아, 여기 바닷가였지 해요.",
+   "en": "When the tide-flat smell drifts in on the wind, I remember we're on the coast."
+  },
+  {
+   "t": "제물포 시절 이야기를 하는 선배를 만나면 학교 역사 수업을 듣는 기분이에요.",
+   "en": "Meeting a senior who talks about the Jemulpo days feels like a school history lesson."
   }
  ],
  "near": [
@@ -89,6 +105,61 @@
    "rx": "컨벤션센터",
    "t": "행사 있는 날엔 컨벤션센터 앞이 정장 입은 사람들로 붐벼요.",
    "en": "On event days, the Convention Center entrance fills up with people in suits."
+  },
+  {
+   "rx": "학군단",
+   "t": "학군단 앞을 지날 땐 아침 구령 소리에 저도 모르게 발을 맞춰요.",
+   "en": "Passing the ROTC building, I fall into step with the morning cadence without meaning to."
+  },
+  {
+   "rx": "예술체육대학",
+   "t": "예체대 건물에선 피아노 소리랑 농구공 소리가 같이 들려요. 묘하게 잘 어울려요.",
+   "en": "From the arts and sports college you hear piano and basketballs at once. Oddly, it works."
+  },
+  {
+   "rx": "동북아경제통상대학",
+   "t": "동북아경제통상대학 앞에선 여러 나라 말이 한 문장 안에 섞여 들려요.",
+   "en": "Outside the College of Northeast Asian Studies, several languages mix in a single sentence."
+  },
+  {
+   "rx": "정보기술대학",
+   "t": "정보기술대학 실습실 불은 과제 마감 전날 새벽까지 안 꺼져요.",
+   "en": "The IT college lab lights stay on until dawn the night before a deadline."
+  },
+  {
+   "rx": "도시과학대학",
+   "t": "도시과학대학 창밖이 송도 신도시라서 수업 자료가 바로 눈앞에 있는 셈이에요.",
+   "en": "The urban science college looks out on Songdo itself. The case study is right outside the window."
+  },
+  {
+   "rx": "학산지",
+   "t": "학산지 물가에 앉아 있으면 송도 빌딩이 물에 거꾸로 비쳐요.",
+   "en": "Sit by Haksan Pond and the Songdo towers hang upside down in the water."
+  },
+  {
+   "rx": "해안전망공원",
+   "t": "해안전망공원 낙조광장에서 해 지는 걸 보면 바닷바람도 용서돼요.",
+   "en": "Watch the sunset at the seaside overlook and you forgive the sea wind."
+  },
+  {
+   "rx": "바이오컴플렉스",
+   "t": "41호관까지 오면 번호 외우기 졸업이에요. 바이오컴플렉스가 제일 끝이거든요.",
+   "en": "Make it to Building 41 and you've graduated from memorizing numbers. The Bio Complex is the last one."
+  },
+  {
+   "rx": "강당 및 공연장",
+   "t": "공연장 앞 계단은 공연 끝나고 사진 찍는 사람들 자리예요.",
+   "en": "The steps outside the concert hall belong to people taking photos after a show."
+  },
+  {
+   "rx": "학생식당|27호관 식당|2호관 식당",
+   "t": "학식 메뉴판 앞에서 오늘의 선택이 하루 기분을 정해요.",
+   "en": "Standing at the cafeteria menu board, today's pick decides today's mood."
+  },
+  {
+   "rx": "제2기숙사|제3기숙사|행복기숙사",
+   "t": "기숙사 앞 편의점은 시험 기간이면 컵라면 진열대부터 비어요.",
+   "en": "At exam time the dorm convenience store runs out of cup noodles first."
   }
  ],
  "seasons": [
