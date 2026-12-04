@@ -209,3 +209,5 @@ window.SCHOOL.shuttle = Object.assign({ loop: "east", name: ["교내 순환 셔�
   ] }, window.SCHOOL.shuttle || {});
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["짜장면", "Jajangmyeon", "🍜", 1.16, 120], ["쫄면", "Chewy spicy noodles", "🌶️", 1.18, 100]];
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 2009년 송도로 옮겨 한꺼번에 지은 새 캠퍼스(재질 서술 자료는 적어 추정). 붉은 벽돌 옛 건물이 없고 흰색, 회색 판넬과 유리 건물이라 벽돌을 빼고 화강석과 유리 위주로 둠
+window.SCHOOL.facades = { mix: {"stone": 0.45, "glass": 0.3, "ribbon": 0.25}, names: [["대학본부", "stone"], ["학산도서관", "glass"], ["컨벤션센터|스포츠센터|바이오컴플렉스|정보기술대학", "glass"], ["기숙사|게스트하우스", "dorm"], ["공중보행로", "glass"]], tint: {"ribbon": "#ecedee"} };
