@@ -126,6 +126,80 @@
     "en": {"q": "What can you see at dusk from INU's Coastal Observation Park?", "o": ["An East Sea sunrise", "A West Sea sunset", "The Han River at night"]}
    },
    "en": {"n": "Ocean View Campus Walk", "intro": "Two things the school proudly lists are flat ground and an ocean view. Start at the pond, cross the field, and walk to the shore where the West Sea sunset shows. Dress warmly, the wind is strong."}
+  },
+  {
+    "id": "songdo_common_ground",
+    "icon": "🏙️",
+    "n": "송도, 모두의 도시",
+    "intro": "창작 프로젝트: 도시공학 학생의 의뢰로 송도캠퍼스를 걸으며 누구나 이용하기 편한 가상의 도시 안내도를 설계한다. 실제 시설의 안전이나 접근성을 평가하는 조사는 아니다.",
+    "xp": 90,
+    "steps": [
+      {
+        "at": {
+          "near": "^도시과학대학$"
+        },
+        "n": "도시과학대학",
+        "t": "도시공학과에서는 도시계획과 공간정보 등을 함께 배운다. 창작 과제의 첫 도면에 출발점과 목적지를 표시했다. 이제 이용자의 이야기를 들어 보자.",
+        "en": {
+          "n": "College of Urban Science",
+          "t": "Urban engineering combines city planning and spatial information. On the fictional project map you mark the start and destination. Next, listen to the people using it."
+        }
+      },
+      {
+        "at": {
+          "near": "^학생회관$"
+        },
+        "n": "학생회관",
+        "t": "가상의 방문객 세 명이 서로 다른 안내를 원한다. 쉬어 갈 곳, 읽기 쉬운 글씨, 계단을 피하는 선택지. 모두의 의견을 안내도에 담기로 한다.",
+        "en": {
+          "n": "Student Center",
+          "t": "Three fictional visitors ask for different things: places to rest, legible text and a choice of routes without stairs. You decide to include all three ideas."
+        }
+      },
+      {
+        "at": {
+          "near": "^정보기술대학$"
+        },
+        "n": "정보기술대학",
+        "t": "가상의 안내 앱 시안을 만든다. 색깔만으로 길을 구별하지 않고 글자와 기호를 함께 넣고, 위치 권한 없이도 지도를 볼 수 있도록 설계했다.",
+        "en": {
+          "n": "College of Information Technology",
+          "t": "You mock up a fictional guide app. Routes use labels and symbols as well as color, and the map can be viewed without granting location access."
+        }
+      },
+      {
+        "at": {
+          "near": "^학산도서관$"
+        },
+        "n": "학산도서관",
+        "t": "안내도 초안을 한 장으로 정리했다. 실제 방문 전에는 최신 공식 안내를 확인하자는 문장도 붙였다. 이제 동료에게 설계 원칙을 설명할 차례다.",
+        "en": {
+          "n": "Haksan Library",
+          "t": "You assemble the draft into a one-page guide, adding a note to check official information before a real visit. Now explain the design principle to your teammate."
+        }
+      }
+    ],
+    "quiz": {
+      "q": "가상의 도시 안내도에서 여러 사람이 정보를 쉽게 이해하도록 돕는 방법은?",
+      "o": [
+        "색만으로 경로 구분하기",
+        "글자와 기호, 색을 함께 쓰기",
+        "위치 권한을 반드시 요구하기"
+      ],
+      "a": 1,
+      "en": {
+        "q": "What helps more people understand the fictional city guide?",
+        "o": [
+          "Distinguish routes only by color",
+          "Use labels, symbols and color together",
+          "Always require location permission"
+        ]
+      }
+    },
+    "en": {
+      "n": "Songdo, a City for Everyone",
+      "intro": "Fictional project: a student of urban engineering asks you to walk around Songdo campus and design a hypothetical guide for everyone. This is not an assessment of real facilities' safety or accessibility."
+    }
   }
  ],
  "finds": [
@@ -139,7 +213,22 @@
   {"id": "pebble", "icon": "🪨", "n": "학산지 조약돌", "d": "연못 둘레를 걷다 주운 매끈한 돌.", "at": {"area": "^학산지$"}, "en": {"n": "Haksanji pebble", "d": "A smooth stone picked up while walking around the pond.", "h": "At the edge of the campus pond"}, "h": "캠퍼스 안 연못 물가"},
   {"id": "scarf", "icon": "🧣", "n": "바닷바람 목도리", "d": "송도 겨울 바람 대비용. 기숙사 문 앞에 꼭 하나씩 걸려 있다.", "at": {"near": "^제2기숙사$"}, "en": {"n": "Sea wind scarf", "d": "For Songdo's winter wind. There's always one hanging by a dorm door.", "h": "At the door of the second dorm, facing the sea wind"}, "h": "바닷바람 맞는 두 번째 숙소 문 앞"},
   {"id": "deptflag", "icon": "🚩", "n": "체육대회 학과 깃발", "d": "체육대회가 끝난 운동장에 남은 작은 깃발.", "at": {"spot": "field"}, "en": {"n": "Sports day department flag", "d": "A small flag left on the field after sports day.", "h": "The big field where sports day flags go up"}, "h": "체육대회 깃발이 서는 넓은 마당"},
-  {"id": "orangesun", "icon": "🟠", "n": "주황 해 조각", "d": "글자 로고에 쓰는 주황은 떠오르는 해를 뜻한다. 바다색 파랑 옆에서 더 밝다.", "at": {"spot": "park"}, "en": {"n": "Piece of orange sun", "d": "The orange in the wordmark stands for a rising sun. It looks brighter next to the sea blue.", "h": "A park that suits the color of a rising sun"}, "h": "떠오르는 해 색이 어울리는 공원"}
+  {"id": "orangesun", "icon": "🟠", "n": "주황 해 조각", "d": "글자 로고에 쓰는 주황은 떠오르는 해를 뜻한다. 바다색 파랑 옆에서 더 밝다.", "at": {"spot": "park"}, "en": {"n": "Piece of orange sun", "d": "The orange in the wordmark stands for a rising sun. It looks brighter next to the sea blue.", "h": "A park that suits the color of a rising sun"}, "h": "떠오르는 해 색이 어울리는 공원"},
+  {
+    "id": "songdo_guide_draft",
+    "icon": "🗺️",
+    "n": "모두의 도시 안내도 초안",
+    "d": "게임 속 도시 설계 과제의 가상 안내도. 글자와 기호를 함께 쓰는 방법을 기록했다.",
+    "h": "도시를 읽는 법을 공부하는 28호관 근처",
+    "at": {
+      "near": "^도시과학대학$"
+    },
+    "en": {
+      "n": "City guide draft",
+      "d": "A fictional map for the in-game design project, with notes on combining labels and symbols.",
+      "h": "Near Bldg 28, where students learn to read cities"
+    }
+  }
  ],
  "folks": [
   {
@@ -276,6 +365,39 @@
      "Afterward one small flag went missing. If it's lying around, keep it as a souvenir."
     ]
    }
+  },
+  {
+    "id": "songdo_guide_student",
+    "icon": "📐",
+    "n": "도시 안내도를 만드는 학생",
+    "role": "누구나 읽을 수 있는 가상의 도시 지도를 연구하는 창작 NPC",
+    "at": {
+      "near": "^도시과학대학$"
+    },
+    "trail": "songdo_common_ground",
+    "find": "songdo_guide_draft",
+    "lines": [
+      "도시공학은 건물뿐 아니라 그 사이를 오가는 사람도 생각하는 분야예요.",
+      "오늘은 가상의 캠퍼스 안내도를 만들고 있어요. 네 곳을 돌며 설계 아이디어를 모아 주세요.",
+      "색깔만으로 설명하지 않는 지도를 만들고 싶어요. 근처에 초안도 하나 준비했어요."
+    ],
+    "after": [
+      "안내도가 완성됐네요! 작은 글자와 헷갈리는 색을 고치는 것도 도시를 만드는 일 같아요.",
+      "실제 길 안내가 필요하면 학교의 최신 안내를 확인해 주세요. 우리가 만든 건 게임 속 설계 과제니까요."
+    ],
+    "en": {
+      "n": "Student designing a city guide",
+      "role": "A fictional NPC researching an imaginary city map that everyone can read",
+      "lines": [
+        "Urban engineering considers not only buildings but the people moving between them.",
+        "Today I'm making a fictional campus guide. Could you collect design ideas at four locations?",
+        "I want a map that doesn't rely only on color. There's a draft somewhere nearby."
+      ],
+      "after": [
+        "The guide is ready! Fixing tiny text and confusing colors feels like part of building a city.",
+        "Check the university's latest guidance for real directions. Our design is just an in-game project."
+      ]
+    }
   }
  ],
  "clubs": [
