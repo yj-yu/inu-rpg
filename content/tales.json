@@ -9,43 +9,82 @@
    "xp": 70,
    "steps": [
     {
-     "at": {"near": "^대학본부$"},
+     "at": {
+      "near": "^대학본부$"
+     },
      "n": "1호관 대학본부",
      "t": "번호 외우기는 여기서 시작한다. 정문으로 들어오면 가장 먼저 보이는 건물이 1호관이다. 첫 번호는 쉽다.",
-     "en": {"n": "Bldg 1, Administration", "t": "Memorizing numbers starts here. Walk in through the main gate and the first building you see is Bldg 1. The first number is the easy one."}
+     "en": {
+      "n": "Bldg 1, Administration",
+      "t": "Memorizing numbers starts here. Walk in through the main gate and the first building you see is Bldg 1. The first number is the easy one."
+     }
     },
     {
-     "at": {"near": "^학산도서관$"},
+     "at": {
+      "near": "^학산도서관$"
+     },
      "n": "학산도서관",
      "t": "중앙도서관에는 번호보다 이름이 먼저 붙었다. 학산도서관. 창가 자리는 시험 기간에 번호표보다 구하기 어렵다.",
-     "en": {"n": "Haksan Library", "t": "The central library is known by name before number: Haksan Library. Window seats here are harder to get in exam season than any number."}
+     "en": {
+      "n": "Haksan Library",
+      "t": "The central library is known by name before number: Haksan Library. Window seats here are harder to get in exam season than any number."
+     }
     },
     {
-     "at": {"near": "^학생회관$"},
+     "at": {
+      "near": "^학생회관$"
+     },
      "n": "학생회관",
      "t": "밥 먹을 데를 물으면 다들 건물 번호부터 댄다. 몇 호관 식당이라고 말하는 게 여기선 자연스럽다.",
-     "en": {"n": "Student Center", "t": "Ask where to eat and people answer with a building number. Saying the cafeteria in Bldg so-and-so is perfectly normal here."}
+     "en": {
+      "n": "Student Center",
+      "t": "Ask where to eat and people answer with a building number. Saying the cafeteria in Bldg so-and-so is perfectly normal here."
+     }
     },
     {
-     "at": {"near": "^공중보행로$"},
+     "at": {
+      "near": "^공중보행로$"
+     },
      "n": "공중보행로",
      "t": "건물 사이를 잇는 다리 길. 비 오는 날엔 번호 순례를 우산 없이 이어 갈 수 있다.",
-     "en": {"n": "Skywalk", "t": "A bridge path linking buildings. On rainy days you can continue the number pilgrimage without an umbrella."}
+     "en": {
+      "n": "Skywalk",
+      "t": "A bridge path linking buildings. On rainy days you can continue the number pilgrimage without an umbrella."
+     }
     },
     {
-     "at": {"near": "^바이오컴플렉스$"},
+     "at": {
+      "near": "^바이오컴플렉스$"
+     },
      "n": "41호관 바이오컴플렉스",
      "t": "번호 순례의 끝. 41호관까지 다 외웠다면 이제 진짜 인천대 사람이다.",
-     "en": {"n": "Bldg 41, Bio Complex", "t": "The end of the number pilgrimage. If you've memorized all the way to Bldg 41, you're officially INU."}
+     "en": {
+      "n": "Bldg 41, Bio Complex",
+      "t": "The end of the number pilgrimage. If you've memorized all the way to Bldg 41, you're officially INU."
+     }
     }
    ],
    "quiz": {
     "q": "41호관은 어느 건물일까요?",
-    "o": ["대학본부", "학산도서관", "바이오컴플렉스"],
+    "o": [
+     "대학본부",
+     "학산도서관",
+     "바이오컴플렉스"
+    ],
     "a": 2,
-    "en": {"q": "Which building is Bldg 41?", "o": ["Administration Building", "Haksan Library", "Bio Complex"]}
+    "en": {
+     "q": "Which building is Bldg 41?",
+     "o": [
+      "Administration Building",
+      "Haksan Library",
+      "Bio Complex"
+     ]
+    }
    },
-   "en": {"n": "From Bldg 1 to Bldg 41", "intro": "At INU, buildings go by numbers. A freshman's first exam is learning where each one is. Start at Bldg 1 and make a pilgrimage all the way to Bldg 41."}
+   "en": {
+    "n": "From Bldg 1 to Bldg 41",
+    "intro": "At INU, buildings go by numbers. A freshman's first exam is learning where each one is. Start at Bldg 1 and make a pilgrimage all the way to Bldg 41."
+   }
   },
   {
    "id": "tosongdo",
@@ -55,37 +94,71 @@
    "xp": 80,
    "steps": [
     {
-     "at": {"spot": "gate"},
+     "at": {
+      "spot": "gate"
+     },
      "n": "정문",
      "t": "송도캠퍼스 공사는 2007년 4월에 시작해 2009년 7월에 끝났다. 바다를 메운 땅 위에 2년 남짓 만에 학교 하나가 섰다.",
-     "en": {"n": "Main Gate", "t": "Construction of the Songdo campus began in April 2007 and finished in July 2009. A whole school rose on reclaimed land in just over two years."}
+     "en": {
+      "n": "Main Gate",
+      "t": "Construction of the Songdo campus began in April 2007 and finished in July 2009. A whole school rose on reclaimed land in just over two years."
+     }
     },
     {
-     "at": {"near": "^대학본부$"},
+     "at": {
+      "near": "^대학본부$"
+     },
      "n": "대학본부",
      "t": "1979년 인천공과대학, 그해 12월 인천대학, 1994년 시립, 2013년 국립대학법인. 학교 살림을 맡은 이 건물은 이름표를 여러 번 바꿔 단 학교의 서류를 다 기억한다.",
-     "en": {"n": "Administration Building", "t": "Incheon College of Technology in 1979, Incheon College that December, a city university in 1994, a national university corporation in 2013. This building remembers the paperwork for every name change."}
+     "en": {
+      "n": "Administration Building",
+      "t": "Incheon College of Technology in 1979, Incheon College that December, a city university in 1994, a national university corporation in 2013. This building remembers the paperwork for every name change."
+     }
     },
     {
-     "at": {"near": "^홍보관$"},
+     "at": {
+      "near": "^홍보관$"
+     },
      "n": "홍보관",
      "t": "2010년 인천전문대학과 하나가 되었고, 2015년 가을부터는 제물포에 남아 있던 학부 수업까지 모두 송도로 모였다. 긴 이사가 그때 끝났다.",
-     "en": {"n": "INU Cube", "t": "In 2010 the school merged with Incheon City College, and from fall 2015 even the undergraduate classes left in Jemulpo moved to Songdo. The long move ended then."}
+     "en": {
+      "n": "INU Cube",
+      "t": "In 2010 the school merged with Incheon City College, and from fall 2015 even the undergraduate classes left in Jemulpo moved to Songdo. The long move ended then."
+     }
     },
     {
-     "at": {"near": "^학산도서관$"},
+     "at": {
+      "near": "^학산도서관$"
+     },
      "n": "학산도서관",
      "t": "휘장에는 진리를 찾는 횃불과 Veritas, Libertas를 새긴 방패가 들어 있다. 학교가 어디로 옮겨 가든 이 두 낱말은 같이 왔다.",
-     "en": {"n": "Haksan Library", "t": "The emblem holds a torch searching for truth and a shield inscribed Veritas and Libertas. Wherever the school moved, those two words came along."}
+     "en": {
+      "n": "Haksan Library",
+      "t": "The emblem holds a torch searching for truth and a shield inscribed Veritas and Libertas. Wherever the school moved, those two words came along."
+     }
     }
    ],
    "quiz": {
     "q": "인천대가 송도 새 캠퍼스로 옮긴 해는?",
-    "o": ["1994년", "2009년", "2015년"],
+    "o": [
+     "1994년",
+     "2009년",
+     "2015년"
+    ],
     "a": 1,
-    "en": {"q": "In what year did INU move to its new Songdo campus?", "o": ["1994", "2009", "2015"]}
+    "en": {
+     "q": "In what year did INU move to its new Songdo campus?",
+     "o": [
+      "1994",
+      "2009",
+      "2015"
+     ]
+    }
    },
-   "en": {"n": "From Dohwa-dong to Songdo", "intro": "The school opened in 1979 as Incheon College of Technology, changed its name as a city university and then a national university corporation, and moved to new land by the sea. Follow the moving boxes."}
+   "en": {
+    "n": "From Dohwa-dong to Songdo",
+    "intro": "The school opened in 1979 as Incheon College of Technology, changed its name as a city university and then a national university corporation, and moved to new land by the sea. Follow the moving boxes."
+   }
   },
   {
    "id": "seawind",
@@ -95,139 +168,409 @@
    "xp": 60,
    "steps": [
     {
-     "at": {"area": "^학산지$", "spot": "pond"},
+     "at": {
+      "area": "^학산지$",
+      "spot": "pond"
+     },
      "n": "학산지",
      "t": "공강 시간에 한 바퀴 도는 사람이 많은 연못. 물가 벤치는 늘 누군가 먼저 앉아 있다.",
-     "en": {"n": "Haksanji Pond", "t": "A pond many people circle between classes. The benches by the water are always taken by someone first."}
+     "en": {
+      "n": "Haksanji Pond",
+      "t": "A pond many people circle between classes. The benches by the water are always taken by someone first."
+     }
     },
     {
-     "at": {"spot": "field"},
+     "at": {
+      "spot": "field"
+     },
      "n": "대운동장",
      "t": "체육대회 날이면 학과 깃발이 줄지어 선다. 고개를 들면 송도 고층 빌딩이 병풍처럼 둘러 있어서 가끔 다른 나라 같다.",
-     "en": {"n": "Main Field", "t": "On sports day, department flags line up here. Look up and Songdo's high rises stand around like a folding screen. Sometimes it feels like another country."}
+     "en": {
+      "n": "Main Field",
+      "t": "On sports day, department flags line up here. Look up and Songdo's high rises stand around like a folding screen. Sometimes it feels like another country."
+     }
     },
     {
-     "at": {"near": "^제1기숙사$"},
+     "at": {
+      "near": "^제1기숙사$"
+     },
      "n": "기숙사",
      "t": "창문으로 바다 쪽 하늘이 보이면 그날은 괜찮은 날이다. 송도 바닷바람은 겨울에 특히 맵다.",
-     "en": {"n": "Dormitory", "t": "If you can see the sky over the sea from your window, it's a decent day. The Songdo sea wind bites hardest in winter."}
+     "en": {
+      "n": "Dormitory",
+      "t": "If you can see the sky over the sea from your window, it's a decent day. The Songdo sea wind bites hardest in winter."
+     }
     },
     {
-     "at": {"area": "해안전망공원", "spot": "sunset"},
+     "at": {
+      "area": "해안전망공원",
+      "spot": "sunset"
+     },
      "n": "해안전망공원 낙조광장",
      "t": "캠퍼스 남서쪽 끝은 바다에 닿는다. 해 질 녘 여기서 보는 서해 노을이 이 학교 오션뷰의 마지막 장면이다.",
-     "en": {"n": "Coastal Observation Park", "t": "The campus's southwest edge touches the sea. The West Sea sunset from here at dusk is the final scene of this school's ocean view."}
+     "en": {
+      "n": "Coastal Observation Park",
+      "t": "The campus's southwest edge touches the sea. The West Sea sunset from here at dusk is the final scene of this school's ocean view."
+     }
     }
    ],
    "quiz": {
     "q": "인천대 해안전망공원에서 해 질 녘 볼 수 있는 것은?",
-    "o": ["동해 일출", "서해 노을", "한강 야경"],
+    "o": [
+     "동해 일출",
+     "서해 노을",
+     "한강 야경"
+    ],
     "a": 1,
-    "en": {"q": "What can you see at dusk from INU's Coastal Observation Park?", "o": ["An East Sea sunrise", "A West Sea sunset", "The Han River at night"]}
+    "en": {
+     "q": "What can you see at dusk from INU's Coastal Observation Park?",
+     "o": [
+      "An East Sea sunrise",
+      "A West Sea sunset",
+      "The Han River at night"
+     ]
+    }
    },
-   "en": {"n": "Ocean View Campus Walk", "intro": "Two things the school proudly lists are flat ground and an ocean view. Start at the pond, cross the field, and walk to the shore where the West Sea sunset shows. Dress warmly, the wind is strong."}
+   "en": {
+    "n": "Ocean View Campus Walk",
+    "intro": "Two things the school proudly lists are flat ground and an ocean view. Start at the pond, cross the field, and walk to the shore where the West Sea sunset shows. Dress warmly, the wind is strong."
+   }
   },
   {
-    "id": "songdo_common_ground",
-    "icon": "🏙️",
-    "n": "송도, 모두의 도시",
-    "intro": "창작 프로젝트: 도시공학 학생의 의뢰로 송도캠퍼스를 걸으며 누구나 이용하기 편한 가상의 도시 안내도를 설계한다. 실제 시설의 안전이나 접근성을 평가하는 조사는 아니다.",
-    "xp": 90,
-    "steps": [
-      {
-        "at": {
-          "near": "^도시과학대학$"
-        },
-        "n": "도시과학대학",
-        "t": "도시공학과에서는 도시계획과 공간정보 등을 함께 배운다. 창작 과제의 첫 도면에 출발점과 목적지를 표시했다. 이제 이용자의 이야기를 들어 보자.",
-        "en": {
-          "n": "College of Urban Science",
-          "t": "Urban engineering combines city planning and spatial information. On the fictional project map you mark the start and destination. Next, listen to the people using it."
-        }
-      },
-      {
-        "at": {
-          "near": "^학생회관$"
-        },
-        "n": "학생회관",
-        "t": "가상의 방문객 세 명이 서로 다른 안내를 원한다. 쉬어 갈 곳, 읽기 쉬운 글씨, 계단을 피하는 선택지. 모두의 의견을 안내도에 담기로 한다.",
-        "en": {
-          "n": "Student Center",
-          "t": "Three fictional visitors ask for different things: places to rest, legible text and a choice of routes without stairs. You decide to include all three ideas."
-        }
-      },
-      {
-        "at": {
-          "near": "^정보기술대학$"
-        },
-        "n": "정보기술대학",
-        "t": "가상의 안내 앱 시안을 만든다. 색깔만으로 길을 구별하지 않고 글자와 기호를 함께 넣고, 위치 권한 없이도 지도를 볼 수 있도록 설계했다.",
-        "en": {
-          "n": "College of Information Technology",
-          "t": "You mock up a fictional guide app. Routes use labels and symbols as well as color, and the map can be viewed without granting location access."
-        }
-      },
-      {
-        "at": {
-          "near": "^학산도서관$"
-        },
-        "n": "학산도서관",
-        "t": "안내도 초안을 한 장으로 정리했다. 실제 방문 전에는 최신 공식 안내를 확인하자는 문장도 붙였다. 이제 동료에게 설계 원칙을 설명할 차례다.",
-        "en": {
-          "n": "Haksan Library",
-          "t": "You assemble the draft into a one-page guide, adding a note to check official information before a real visit. Now explain the design principle to your teammate."
-        }
-      }
-    ],
-    "quiz": {
-      "q": "가상의 도시 안내도에서 여러 사람이 정보를 쉽게 이해하도록 돕는 방법은?",
-      "o": [
-        "색만으로 경로 구분하기",
-        "글자와 기호, 색을 함께 쓰기",
-        "위치 권한을 반드시 요구하기"
-      ],
-      "a": 1,
-      "en": {
-        "q": "What helps more people understand the fictional city guide?",
-        "o": [
-          "Distinguish routes only by color",
-          "Use labels, symbols and color together",
-          "Always require location permission"
-        ]
-      }
+   "id": "songdo_common_ground",
+   "icon": "🏙️",
+   "n": "송도, 모두의 도시",
+   "intro": "창작 프로젝트: 도시공학 학생의 의뢰로 송도캠퍼스를 걸으며 누구나 이용하기 편한 가상의 도시 안내도를 설계한다. 실제 시설의 안전이나 접근성을 평가하는 조사는 아니다.",
+   "xp": 90,
+   "steps": [
+    {
+     "at": {
+      "near": "^도시과학대학$"
+     },
+     "n": "도시과학대학",
+     "t": "도시공학과에서는 도시계획과 공간정보 등을 함께 배운다. 창작 과제의 첫 도면에 출발점과 목적지를 표시했다. 이제 이용자의 이야기를 들어 보자.",
+     "en": {
+      "n": "College of Urban Science",
+      "t": "Urban engineering combines city planning and spatial information. On the fictional project map you mark the start and destination. Next, listen to the people using it."
+     }
     },
-    "en": {
-      "n": "Songdo, a City for Everyone",
-      "intro": "Fictional project: a student of urban engineering asks you to walk around Songdo campus and design a hypothetical guide for everyone. This is not an assessment of real facilities' safety or accessibility."
+    {
+     "at": {
+      "near": "^학생회관$"
+     },
+     "n": "학생회관",
+     "t": "가상의 방문객 세 명이 서로 다른 안내를 원한다. 쉬어 갈 곳, 읽기 쉬운 글씨, 계단을 피하는 선택지. 모두의 의견을 안내도에 담기로 한다.",
+     "en": {
+      "n": "Student Center",
+      "t": "Three fictional visitors ask for different things: places to rest, legible text and a choice of routes without stairs. You decide to include all three ideas."
+     }
+    },
+    {
+     "at": {
+      "near": "^정보기술대학$"
+     },
+     "n": "정보기술대학",
+     "t": "가상의 안내 앱 시안을 만든다. 색깔만으로 길을 구별하지 않고 글자와 기호를 함께 넣고, 위치 권한 없이도 지도를 볼 수 있도록 설계했다.",
+     "en": {
+      "n": "College of Information Technology",
+      "t": "You mock up a fictional guide app. Routes use labels and symbols as well as color, and the map can be viewed without granting location access."
+     }
+    },
+    {
+     "at": {
+      "near": "^학산도서관$"
+     },
+     "n": "학산도서관",
+     "t": "안내도 초안을 한 장으로 정리했다. 실제 방문 전에는 최신 공식 안내를 확인하자는 문장도 붙였다. 이제 동료에게 설계 원칙을 설명할 차례다.",
+     "en": {
+      "n": "Haksan Library",
+      "t": "You assemble the draft into a one-page guide, adding a note to check official information before a real visit. Now explain the design principle to your teammate."
+     }
     }
+   ],
+   "quiz": {
+    "q": "가상의 도시 안내도에서 여러 사람이 정보를 쉽게 이해하도록 돕는 방법은?",
+    "o": [
+     "색만으로 경로 구분하기",
+     "글자와 기호, 색을 함께 쓰기",
+     "위치 권한을 반드시 요구하기"
+    ],
+    "a": 1,
+    "en": {
+     "q": "What helps more people understand the fictional city guide?",
+     "o": [
+      "Distinguish routes only by color",
+      "Use labels, symbols and color together",
+      "Always require location permission"
+     ]
+    }
+   },
+   "en": {
+    "n": "Songdo, a City for Everyone",
+    "intro": "Fictional project: a student of urban engineering asks you to walk around Songdo campus and design a hypothetical guide for everyone. This is not an assessment of real facilities' safety or accessibility."
+   }
+  },
+  {
+   "id": "biofence",
+   "icon": "🧪",
+   "n": "울타리 너머 약 공장",
+   "intro": "캠퍼스 동쪽 길 건너에 하얀 상자 같은 큰 건물이 늘어서 있다. 바이오 의약품 공장이다. 강의실에서 공장까지, 송도가 약을 만드는 도시가 된 이야기를 따라 걸어 보자.",
+   "xp": 70,
+   "steps": [
+    {
+     "at": {
+      "near": "^생명과학대학$"
+     },
+     "n": "생명과학대학",
+     "t": "송도 바이오클러스터는 4, 5, 7, 11공구에 걸쳐 있고 우리나라 바이오 의약품 수출의 절반쯤을 맡는다. 실험 수업에서 배운 세포 배양이 이웃 공장에서는 수만 리터 단위로 돌아간다.",
+     "en": {
+      "n": "College of Life Sciences",
+      "t": "The Songdo bio cluster spans districts 4, 5, 7 and 11 and handles about half of Korea's bio drug exports. The cell culture you learn in lab class runs next door in batches of tens of thousands of liters."
+     }
+    },
+    {
+     "at": {
+      "area": "^셀트리온 제1공장$"
+     },
+     "n": "송도 1호 공장",
+     "t": "2002년, 바다를 메우는 공사가 끝나기도 전에 이 땅을 산 회사가 있었다. 2005년 5만 리터짜리 1공장을 지어 송도 첫 입주 기업이 되었다. 인천대가 송도로 이사 오기 4년 전 일이다.",
+     "en": {
+      "n": "Songdo's First Plant",
+      "t": "In 2002 one company bought this plot before the land reclamation was even finished. In 2005 it opened a 50,000 liter plant and became Songdo's first tenant, four years before the university moved here."
+     }
+    },
+    {
+     "at": {
+      "poi": "^셀트리온2공장앞$",
+      "area": "^셀트리온 제2공장$"
+     },
+     "n": "2공장 앞 정류장",
+     "t": "송도의 의약품 생산 능력은 2010년 5만 리터에서 2015년 33만, 2020년 56만 리터로 늘었고, 2024년에는 짓는 공장까지 합쳐 116만 리터쯤 되었다. 같은 때 샌프란시스코는 34만, 싱가포르는 21만 리터였다.",
+     "en": {
+      "n": "Plant 2 Bus Stop",
+      "t": "Songdo's drug production capacity grew from 50,000 liters in 2010 to 330,000 in 2015 and 560,000 in 2020. By 2024, counting plants under construction, it was about 1.16 million liters, against 340,000 in San Francisco and 210,000 in Singapore."
+     }
+    },
+    {
+     "at": {
+      "near": "^바이오컴플렉스$"
+     },
+     "n": "41호관 바이오컴플렉스",
+     "t": "번호가 가장 큰 건물 이름이 바이오컴플렉스다. 2032년이면 송도의 생산 능력은 214만 리터를 넘길 계획이라고 한다. 강의실에서 몇 분만 걸으면 약 공장 앞에 닿는 캠퍼스는 흔치 않다.",
+     "en": {
+      "n": "Building 41, Bio Complex",
+      "t": "The building with the highest number is called the Bio Complex. Songdo plans to pass 2.14 million liters of capacity by 2032. A campus where a few minutes' walk takes you from class to a drug plant is rare."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "송도에 처음 들어온 바이오 공장 1공장의 크기는?",
+    "o": [
+     "5천 리터",
+     "5만 리터",
+     "50만 리터"
+    ],
+    "a": 1,
+    "en": {
+     "q": "How big was the first bio plant to open in Songdo?",
+     "o": [
+      "5,000 liters",
+      "50,000 liters",
+      "500,000 liters"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Drug Plants Beyond the Fence",
+    "intro": "Across the road east of campus stand big white boxes in a row. They are bio drug plants. Walk from the classroom to the factory and follow how Songdo became a city that makes medicine."
+   }
   }
  ],
  "finds": [
-  {"id": "flamemane", "icon": "🔥", "n": "횃불이 갈기 한 가닥", "d": "불꽃 갈기를 가진 새내기 사자 횃불이가 낮잠 자다 흘린 갈기.", "at": {"c": [215, -235]}, "en": {"n": "Strand of Hwaetbuli's mane", "d": "Shed by Hwaetbuli, the freshman lion with a flaming mane, during a nap.", "h": "A sunny corner perfect for a lion's nap"}, "h": "사자가 낮잠 자기 좋은 볕 드는 구석"},
-  {"id": "hakjam", "icon": "🧥", "n": "파란 학잠 단추", "d": "대학본부 앞에서 횃불이 인형을 들고 챌린지 춤을 추던 날 떨어진 단추. 그 영상은 재학생 수의 스무 배 넘게 재생됐다.", "at": {"near": "^대학본부$"}, "en": {"n": "Blue varsity jacket button", "d": "Fell off on the day students danced a challenge with a Hwaetbuli plush in front of the Administration Building. That clip got over twenty times as many views as there are students.", "h": "In front of the building numbered one"}, "h": "번호 1번이 붙은 건물 앞"},
-  {"id": "plate41", "icon": "🔢", "n": "41호관 번호판", "d": "번호 순례 마지막 건물의 번호판. 다 모으면 길을 안 잃는다는 말이 있다.", "at": {"near": "^바이오컴플렉스$"}, "en": {"n": "Bldg 41 number plate", "d": "The number plate of the last building on the pilgrimage. They say collect them all and you'll never get lost.", "h": "The life science building where the number pilgrimage ends"}, "h": "번호 순례가 끝나는 생명과학 건물"},
-  {"id": "veritas", "icon": "🛡️", "n": "Veritas 방패 배지", "d": "휘장 속 방패를 본뜬 배지. 진리와 자유가 새겨져 있다.", "at": {"near": "^학산도서관$"}, "en": {"n": "Veritas shield badge", "d": "A badge shaped like the shield on the emblem, inscribed with truth and liberty.", "h": "The big house of books where truth is kept"}, "h": "진리를 모아 두는 큰 책의 집"},
-  {"id": "sunsetcard", "icon": "🌇", "n": "서해 노을 엽서", "d": "낙조광장에서 찍은 노을 사진으로 만든 엽서.", "at": {"spot": "sunset", "area": "해안전망공원"}, "en": {"n": "West Sea sunset postcard", "d": "A postcard made from a sunset photo taken at the shoreline park.", "h": "A seaside park where the West Sea sun goes down"}, "h": "서해 해가 지는 바닷가 공원"},
-  {"id": "line1ticket", "icon": "🚇", "n": "인천대입구역 승차권", "d": "2009년 6월 문을 연 역. 학교까지 금방이라 지각 핑계로는 못 쓴다.", "at": {"spot": "gate"}, "en": {"n": "INU Station ticket", "d": "The station opened in June 2009. It's so close to campus that it doesn't work as an excuse for being late.", "h": "The school entrance you reach up from the subway"}, "h": "지하철에서 올라오면 닿는 학교 입구"},
-  {"id": "mealticket", "icon": "🍱", "n": "학생식당 식권", "d": "몇 호관 식당으로 갈지 정하는 게 오늘의 가장 큰 고민.", "at": {"poi": "^학생식당$", "near": "^학생회관$"}, "en": {"n": "Cafeteria meal ticket", "d": "Deciding which numbered building's cafeteria to visit is the biggest decision of the day.", "h": "The student building that smells of lunch"}, "h": "밥 냄새 나는 학생들 건물"},
-  {"id": "pebble", "icon": "🪨", "n": "학산지 조약돌", "d": "연못 둘레를 걷다 주운 매끈한 돌.", "at": {"area": "^학산지$"}, "en": {"n": "Haksanji pebble", "d": "A smooth stone picked up while walking around the pond.", "h": "At the edge of the campus pond"}, "h": "캠퍼스 안 연못 물가"},
-  {"id": "scarf", "icon": "🧣", "n": "바닷바람 목도리", "d": "송도 겨울 바람 대비용. 기숙사 문 앞에 꼭 하나씩 걸려 있다.", "at": {"near": "^제2기숙사$"}, "en": {"n": "Sea wind scarf", "d": "For Songdo's winter wind. There's always one hanging by a dorm door.", "h": "At the door of the second dorm, facing the sea wind"}, "h": "바닷바람 맞는 두 번째 숙소 문 앞"},
-  {"id": "deptflag", "icon": "🚩", "n": "체육대회 학과 깃발", "d": "체육대회가 끝난 운동장에 남은 작은 깃발.", "at": {"spot": "field"}, "en": {"n": "Sports day department flag", "d": "A small flag left on the field after sports day.", "h": "The big field where sports day flags go up"}, "h": "체육대회 깃발이 서는 넓은 마당"},
-  {"id": "orangesun", "icon": "🟠", "n": "주황 해 조각", "d": "글자 로고에 쓰는 주황은 떠오르는 해를 뜻한다. 바다색 파랑 옆에서 더 밝다.", "at": {"spot": "park"}, "en": {"n": "Piece of orange sun", "d": "The orange in the wordmark stands for a rising sun. It looks brighter next to the sea blue.", "h": "A park that suits the color of a rising sun"}, "h": "떠오르는 해 색이 어울리는 공원"},
   {
-    "id": "songdo_guide_draft",
-    "icon": "🗺️",
-    "n": "모두의 도시 안내도 초안",
-    "d": "게임 속 도시 설계 과제의 가상 안내도. 글자와 기호를 함께 쓰는 방법을 기록했다.",
-    "h": "도시를 읽는 법을 공부하는 28호관 근처",
-    "at": {
-      "near": "^도시과학대학$"
-    },
-    "en": {
-      "n": "City guide draft",
-      "d": "A fictional map for the in-game design project, with notes on combining labels and symbols.",
-      "h": "Near Bldg 28, where students learn to read cities"
-    }
+   "id": "flamemane",
+   "icon": "🔥",
+   "n": "횃불이 갈기 한 가닥",
+   "d": "불꽃 갈기를 가진 새내기 사자 횃불이가 낮잠 자다 흘린 갈기.",
+   "at": {
+    "c": [
+     215,
+     -235
+    ]
+   },
+   "en": {
+    "n": "Strand of Hwaetbuli's mane",
+    "d": "Shed by Hwaetbuli, the freshman lion with a flaming mane, during a nap.",
+    "h": "A sunny corner perfect for a lion's nap"
+   },
+   "h": "사자가 낮잠 자기 좋은 볕 드는 구석"
+  },
+  {
+   "id": "hakjam",
+   "icon": "🧥",
+   "n": "파란 학잠 단추",
+   "d": "대학본부 앞에서 횃불이 인형을 들고 챌린지 춤을 추던 날 떨어진 단추. 그 영상은 재학생 수의 스무 배 넘게 재생됐다.",
+   "at": {
+    "near": "^대학본부$"
+   },
+   "en": {
+    "n": "Blue varsity jacket button",
+    "d": "Fell off on the day students danced a challenge with a Hwaetbuli plush in front of the Administration Building. That clip got over twenty times as many views as there are students.",
+    "h": "In front of the building numbered one"
+   },
+   "h": "번호 1번이 붙은 건물 앞"
+  },
+  {
+   "id": "plate41",
+   "icon": "🔢",
+   "n": "41호관 번호판",
+   "d": "번호 순례 마지막 건물의 번호판. 다 모으면 길을 안 잃는다는 말이 있다.",
+   "at": {
+    "near": "^바이오컴플렉스$"
+   },
+   "en": {
+    "n": "Bldg 41 number plate",
+    "d": "The number plate of the last building on the pilgrimage. They say collect them all and you'll never get lost.",
+    "h": "The life science building where the number pilgrimage ends"
+   },
+   "h": "번호 순례가 끝나는 생명과학 건물"
+  },
+  {
+   "id": "veritas",
+   "icon": "🛡️",
+   "n": "Veritas 방패 배지",
+   "d": "휘장 속 방패를 본뜬 배지. 진리와 자유가 새겨져 있다.",
+   "at": {
+    "near": "^학산도서관$"
+   },
+   "en": {
+    "n": "Veritas shield badge",
+    "d": "A badge shaped like the shield on the emblem, inscribed with truth and liberty.",
+    "h": "The big house of books where truth is kept"
+   },
+   "h": "진리를 모아 두는 큰 책의 집"
+  },
+  {
+   "id": "sunsetcard",
+   "icon": "🌇",
+   "n": "서해 노을 엽서",
+   "d": "낙조광장에서 찍은 노을 사진으로 만든 엽서.",
+   "at": {
+    "spot": "sunset",
+    "area": "해안전망공원"
+   },
+   "en": {
+    "n": "West Sea sunset postcard",
+    "d": "A postcard made from a sunset photo taken at the shoreline park.",
+    "h": "A seaside park where the West Sea sun goes down"
+   },
+   "h": "서해 해가 지는 바닷가 공원"
+  },
+  {
+   "id": "line1ticket",
+   "icon": "🚇",
+   "n": "인천대입구역 승차권",
+   "d": "2009년 6월 문을 연 역. 학교까지 금방이라 지각 핑계로는 못 쓴다.",
+   "at": {
+    "spot": "gate"
+   },
+   "en": {
+    "n": "INU Station ticket",
+    "d": "The station opened in June 2009. It's so close to campus that it doesn't work as an excuse for being late.",
+    "h": "The school entrance you reach up from the subway"
+   },
+   "h": "지하철에서 올라오면 닿는 학교 입구"
+  },
+  {
+   "id": "mealticket",
+   "icon": "🍱",
+   "n": "학생식당 식권",
+   "d": "몇 호관 식당으로 갈지 정하는 게 오늘의 가장 큰 고민.",
+   "at": {
+    "poi": "^학생식당$",
+    "near": "^학생회관$"
+   },
+   "en": {
+    "n": "Cafeteria meal ticket",
+    "d": "Deciding which numbered building's cafeteria to visit is the biggest decision of the day.",
+    "h": "The student building that smells of lunch"
+   },
+   "h": "밥 냄새 나는 학생들 건물"
+  },
+  {
+   "id": "pebble",
+   "icon": "🪨",
+   "n": "학산지 조약돌",
+   "d": "연못 둘레를 걷다 주운 매끈한 돌.",
+   "at": {
+    "area": "^학산지$"
+   },
+   "en": {
+    "n": "Haksanji pebble",
+    "d": "A smooth stone picked up while walking around the pond.",
+    "h": "At the edge of the campus pond"
+   },
+   "h": "캠퍼스 안 연못 물가"
+  },
+  {
+   "id": "scarf",
+   "icon": "🧣",
+   "n": "바닷바람 목도리",
+   "d": "송도 겨울 바람 대비용. 기숙사 문 앞에 꼭 하나씩 걸려 있다.",
+   "at": {
+    "near": "^제2기숙사$"
+   },
+   "en": {
+    "n": "Sea wind scarf",
+    "d": "For Songdo's winter wind. There's always one hanging by a dorm door.",
+    "h": "At the door of the second dorm, facing the sea wind"
+   },
+   "h": "바닷바람 맞는 두 번째 숙소 문 앞"
+  },
+  {
+   "id": "deptflag",
+   "icon": "🚩",
+   "n": "체육대회 학과 깃발",
+   "d": "체육대회가 끝난 운동장에 남은 작은 깃발.",
+   "at": {
+    "spot": "field"
+   },
+   "en": {
+    "n": "Sports day department flag",
+    "d": "A small flag left on the field after sports day.",
+    "h": "The big field where sports day flags go up"
+   },
+   "h": "체육대회 깃발이 서는 넓은 마당"
+  },
+  {
+   "id": "orangesun",
+   "icon": "🟠",
+   "n": "주황 해 조각",
+   "d": "글자 로고에 쓰는 주황은 떠오르는 해를 뜻한다. 바다색 파랑 옆에서 더 밝다.",
+   "at": {
+    "spot": "park"
+   },
+   "en": {
+    "n": "Piece of orange sun",
+    "d": "The orange in the wordmark stands for a rising sun. It looks brighter next to the sea blue.",
+    "h": "A park that suits the color of a rising sun"
+   },
+   "h": "떠오르는 해 색이 어울리는 공원"
+  },
+  {
+   "id": "songdo_guide_draft",
+   "icon": "🗺️",
+   "n": "모두의 도시 안내도 초안",
+   "d": "게임 속 도시 설계 과제의 가상 안내도. 글자와 기호를 함께 쓰는 방법을 기록했다.",
+   "h": "도시를 읽는 법을 공부하는 28호관 근처",
+   "at": {
+    "near": "^도시과학대학$"
+   },
+   "en": {
+    "n": "City guide draft",
+    "d": "A fictional map for the in-game design project, with notes on combining labels and symbols.",
+    "h": "Near Bldg 28, where students learn to read cities"
+   }
   }
  ],
  "folks": [
@@ -256,9 +599,15 @@
      "They say walking all the way to Bldg 41, the Bio Complex, locks them in. Want to come?",
      "Oh, I dropped a meal ticket. If you see it, go ahead and use it."
     ],
-    "after": ["Did you make it to Building 41? Now I can picture the route just from the number. Half the time, anyway.", "Next time I'll show you how to cross on the skywalk without getting wet on a rainy day."]
+    "after": [
+     "Did you make it to Building 41? Now I can picture the route just from the number. Half the time, anyway.",
+     "Next time I'll show you how to cross on the skywalk without getting wet on a rainy day."
+    ]
    },
-   "after": ["41호관까지 가 봤어요? 저는 이제 번호만 들어도 길이 머릿속에 그려져요. 반쯤은요.", "다음엔 비 오는 날 공중보행로로 안 젖고 건너가는 길도 알려 줄게요."]
+   "after": [
+    "41호관까지 가 봤어요? 저는 이제 번호만 들어도 길이 머릿속에 그려져요. 반쯤은요.",
+    "다음엔 비 오는 날 공중보행로로 안 젖고 건너가는 길도 알려 줄게요."
+   ]
   },
   {
    "id": "torchlion",
@@ -310,9 +659,15 @@
      "Go to the Sunset Plaza at the southwest edge. That's the best spot for a West Sea sunset.",
      "If you see a smooth pebble on the way, pick one up. It feels nice in your hand."
     ],
-    "after": ["Did you catch the sunset at the plaza? Clear autumn evenings are the reddest.", "The wind is strong in winter, so bring a scarf. Winter sunsets have a deeper color."]
+    "after": [
+     "Did you catch the sunset at the plaza? Clear autumn evenings are the reddest.",
+     "The wind is strong in winter, so bring a scarf. Winter sunsets have a deeper color."
+    ]
    },
-   "after": ["낙조광장 노을 봤어요? 하늘 맑은 가을이 제일 붉어요.", "겨울엔 바람이 세니까 목도리 꼭 하고 와요. 겨울 노을은 색이 더 깊거든요."]
+   "after": [
+    "낙조광장 노을 봤어요? 하늘 맑은 가을이 제일 붉어요.",
+    "겨울엔 바람이 세니까 목도리 꼭 하고 와요. 겨울 노을은 색이 더 깊거든요."
+   ]
   },
   {
    "id": "jemulpoalum",
@@ -338,9 +693,15 @@
      "Starting as Incheon Institute of Technology in 1979, this school changed its name tag more times than I can count.",
      "Start at the main gate and follow the school's moving boxes. It's a long road."
     ],
-    "after": ["Reaching the library means the boxes are unpacked. In my day that move dragged on for years.", "When alumni get together, voices still rise the moment the old campus comes up."]
+    "after": [
+     "Reaching the library means the boxes are unpacked. In my day that move dragged on for years.",
+     "When alumni get together, voices still rise the moment the old campus comes up."
+    ]
    },
-   "after": ["도서관까지 왔으면 이삿짐 다 푼 거야. 우리 때는 그 이사가 몇 해에 걸쳐 이어졌어.", "동문들끼리 모이면 아직도 옛 캠퍼스 얘기만 나오면 목소리가 커져."]
+   "after": [
+    "도서관까지 왔으면 이삿짐 다 푼 거야. 우리 때는 그 이사가 몇 해에 걸쳐 이어졌어.",
+    "동문들끼리 모이면 아직도 옛 캠퍼스 얘기만 나오면 목소리가 커져."
+   ]
   },
   {
    "id": "flagbearer",
@@ -367,45 +728,80 @@
    }
   },
   {
-    "id": "songdo_guide_student",
-    "icon": "📐",
-    "n": "도시 안내도를 만드는 학생",
-    "role": "누구나 읽을 수 있는 가상의 도시 지도를 연구하는 창작 NPC",
-    "at": {
-      "near": "^도시과학대학$"
-    },
-    "trail": "songdo_common_ground",
-    "find": "songdo_guide_draft",
+   "id": "songdo_guide_student",
+   "icon": "📐",
+   "n": "도시 안내도를 만드는 학생",
+   "role": "누구나 읽을 수 있는 가상의 도시 지도를 연구하는 창작 NPC",
+   "at": {
+    "near": "^도시과학대학$"
+   },
+   "trail": "songdo_common_ground",
+   "find": "songdo_guide_draft",
+   "lines": [
+    "도시공학은 건물뿐 아니라 그 사이를 오가는 사람도 생각하는 분야예요.",
+    "오늘은 가상의 캠퍼스 안내도를 만들고 있어요. 네 곳을 돌며 설계 아이디어를 모아 주세요.",
+    "색깔만으로 설명하지 않는 지도를 만들고 싶어요. 근처에 초안도 하나 준비했어요."
+   ],
+   "after": [
+    "안내도가 완성됐네요! 작은 글자와 헷갈리는 색을 고치는 것도 도시를 만드는 일 같아요.",
+    "실제 길 안내가 필요하면 학교의 최신 안내를 확인해 주세요. 우리가 만든 건 게임 속 설계 과제니까요."
+   ],
+   "en": {
+    "n": "Student designing a city guide",
+    "role": "A fictional NPC researching an imaginary city map that everyone can read",
     "lines": [
-      "도시공학은 건물뿐 아니라 그 사이를 오가는 사람도 생각하는 분야예요.",
-      "오늘은 가상의 캠퍼스 안내도를 만들고 있어요. 네 곳을 돌며 설계 아이디어를 모아 주세요.",
-      "색깔만으로 설명하지 않는 지도를 만들고 싶어요. 근처에 초안도 하나 준비했어요."
+     "Urban engineering considers not only buildings but the people moving between them.",
+     "Today I'm making a fictional campus guide. Could you collect design ideas at four locations?",
+     "I want a map that doesn't rely only on color. There's a draft somewhere nearby."
     ],
     "after": [
-      "안내도가 완성됐네요! 작은 글자와 헷갈리는 색을 고치는 것도 도시를 만드는 일 같아요.",
-      "실제 길 안내가 필요하면 학교의 최신 안내를 확인해 주세요. 우리가 만든 건 게임 속 설계 과제니까요."
-    ],
-    "en": {
-      "n": "Student designing a city guide",
-      "role": "A fictional NPC researching an imaginary city map that everyone can read",
-      "lines": [
-        "Urban engineering considers not only buildings but the people moving between them.",
-        "Today I'm making a fictional campus guide. Could you collect design ideas at four locations?",
-        "I want a map that doesn't rely only on color. There's a draft somewhere nearby."
-      ],
-      "after": [
-        "The guide is ready! Fixing tiny text and confusing colors feels like part of building a city.",
-        "Check the university's latest guidance for real directions. Our design is just an in-game project."
-      ]
-    }
+     "The guide is ready! Fixing tiny text and confusing colors feels like part of building a city.",
+     "Check the university's latest guidance for real directions. Our design is just an in-game project."
+    ]
+   }
   }
  ],
  "clubs": [
-  {"n": "창작 음악 동아리 포크라인", "d": "직접 쓴 곡을 기타 한 대로 다듬어 무대에 올린다. 오늘은 후렴 가사를 고치는 중.", "en": {"n": "Folk Line, original music club", "d": "Members write their own songs and polish them on one guitar before taking the stage. Today they are rewriting a chorus."}},
+  {
+   "n": "창작 음악 동아리 포크라인",
+   "d": "직접 쓴 곡을 기타 한 대로 다듬어 무대에 올린다. 오늘은 후렴 가사를 고치는 중.",
+   "en": {
+    "n": "Folk Line, original music club",
+    "d": "Members write their own songs and polish them on one guitar before taking the stage. Today they are rewriting a chorus."
+   }
+  },
   null,
-  {"n": "사진 동아리 하양검정", "d": "흑백 필름처럼 캠퍼스를 담는다. 해 질 녘 송도 바닷바람 속 출사를 같이 갈 사람을 찾는다.", "en": {"n": "Hayang Geomjeong photography club", "d": "They shoot the campus like black and white film and are looking for company on a sunset photo walk in the Songdo sea breeze."}},
-  {"n": "바둑 동아리 기우회", "d": "바둑판 앞에서 한 수에 오 분. 처음 온 사람에게는 오목부터 같이 둔다.", "en": {"n": "Giwoohoe baduk club", "d": "Five minutes per move over the board. Newcomers start with a friendly game of omok."}},
-  {"n": "코딩 동아리 멋쟁이사자처럼", "d": "한 학기 동안 팀을 짜 웹 서비스를 하나 만든다. 천막 노트북에 지난 해커톤 결과물이 돌아간다.", "en": {"n": "Likelion coding club", "d": "Teams spend a semester building one web service. The laptop on the table is running last hackathon's project."}},
-  {"n": "요리 동아리 COOKINU", "d": "자취방 냉장고 재료로 한 끼 만들기. 오늘의 시식은 달걀볶음밥.", "en": {"n": "COOKINU cooking club", "d": "One meal from whatever is in a studio fridge. Today's tasting is egg fried rice."}}
+  {
+   "n": "사진 동아리 하양검정",
+   "d": "흑백 필름처럼 캠퍼스를 담는다. 해 질 녘 송도 바닷바람 속 출사를 같이 갈 사람을 찾는다.",
+   "en": {
+    "n": "Hayang Geomjeong photography club",
+    "d": "They shoot the campus like black and white film and are looking for company on a sunset photo walk in the Songdo sea breeze."
+   }
+  },
+  {
+   "n": "바둑 동아리 기우회",
+   "d": "바둑판 앞에서 한 수에 오 분. 처음 온 사람에게는 오목부터 같이 둔다.",
+   "en": {
+    "n": "Giwoohoe baduk club",
+    "d": "Five minutes per move over the board. Newcomers start with a friendly game of omok."
+   }
+  },
+  {
+   "n": "코딩 동아리 멋쟁이사자처럼",
+   "d": "한 학기 동안 팀을 짜 웹 서비스를 하나 만든다. 천막 노트북에 지난 해커톤 결과물이 돌아간다.",
+   "en": {
+    "n": "Likelion coding club",
+    "d": "Teams spend a semester building one web service. The laptop on the table is running last hackathon's project."
+   }
+  },
+  {
+   "n": "요리 동아리 COOKINU",
+   "d": "자취방 냉장고 재료로 한 끼 만들기. 오늘의 시식은 달걀볶음밥.",
+   "en": {
+    "n": "COOKINU cooking club",
+    "d": "One meal from whatever is in a studio fridge. Today's tasting is egg fried rice."
+   }
+  }
  ]
 }
