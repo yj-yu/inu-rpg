@@ -285,6 +285,65 @@
      "spot": "field"
     }
    ]
+  },
+  {
+   "id": "logisticslab",
+   "icon": "📦",
+   "n": "송도 물류 해커톤 준비팀",
+   "d": "가상의 캠퍼스 배송 자료로 이동 경로를 설계하고 모의 해커톤 발표를 준비한다.",
+   "color": "#176b78",
+   "xp": 180,
+   "en": {
+    "n": "Songdo Logistics Hackathon Team",
+    "d": "Design a delivery route using fictional campus data and prepare a mock hackathon pitch."
+   },
+   "steps": [
+    {
+     "b": "학산도서관",
+     "t": "도서관에서 가상 배송 목록 정리하기(E)",
+     "say": "다섯 건의 가상 배송 요청을 시간대별로 나눠 본다. 실제 학생 개인정보는 쓰지 않는다.",
+     "en": {
+      "t": "Sort mock delivery requests at Haksan Library (E)",
+      "say": "Sort five fictional deliveries by time window. No real student information is used."
+     }
+    },
+    {
+     "b": "물류대학원",
+     "t": "물류대학원에서 배송 경로 초안 만들기(E)",
+     "say": "팀원이 빈 차로 돌아오는 구간을 줄여 보자고 제안한다. 안전한 보행 동선을 우선한다.",
+     "en": {
+      "t": "Draft a route at the Graduate School of Logistics (E)",
+      "say": "A teammate suggests reducing empty return trips while prioritizing safe pedestrian routes."
+     }
+    },
+    {
+     "b": "정보기술대학",
+     "t": "정보기술대학에서 모의 경로 점검하기(E)",
+     "say": "가상 주문 하나를 취소해도 나머지 배송 순서가 유지되는지 확인한다.",
+     "en": {
+      "t": "Check the simulated route at the College of IT (E)",
+      "say": "Cancel a fictional order and check whether the remaining delivery sequence still works."
+     }
+    },
+    {
+     "b": "복지회관",
+     "t": "복지회관에서 팀원 피드백 받기(E)",
+     "say": "점심을 먹으며 설명하기 어려운 부분을 찾는다. 빠른 배송보다 알아보기 쉬운 안내가 먼저다.",
+     "en": {
+      "t": "Get team feedback at the Welfare Hall (E)",
+      "say": "Over lunch, find the confusing parts. Clear directions matter more than fast delivery."
+     }
+    },
+    {
+     "b": "컨벤션센터",
+     "t": "컨벤션센터에서 모의 결과 발표하기(E)",
+     "say": "팀은 경로 그림과 예상 이동 시간을 발표한다. 오늘의 캠퍼스 모의 해커톤이 끝났다.",
+     "en": {
+      "t": "Give a mock pitch at the Convention Center (E)",
+      "say": "The team presents a route diagram and estimated travel times. The fictional campus hackathon is complete."
+     }
+    }
+   ]
   }
  ]
 }

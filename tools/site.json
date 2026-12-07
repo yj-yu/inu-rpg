@@ -80,10 +80,12 @@
    "en": "Dormitory 1"
   },
   "제2기숙사": {
-   "en": "Dormitory 2"
+   "en": "Dormitory 2",
+   "fl": 12
   },
   "제3기숙사": {
-   "en": "Dormitory 3"
+   "en": "Dormitory 3",
+   "fl": 12
   },
   "자연과학/생명과학기술대학": {
    "n": "자연과학대학",

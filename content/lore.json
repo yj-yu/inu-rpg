@@ -160,6 +160,21 @@
    "rx": "제2기숙사|제3기숙사|행복기숙사",
    "t": "기숙사 앞 편의점은 시험 기간이면 컵라면 진열대부터 비어요.",
    "en": "At exam time the dorm convenience store runs out of cup noodles first."
+  },
+  {
+   "rx": "물류대학원|동북아경제통상대학",
+   "t": "배송 순서를 바꾸니 빈 차로 돌아가는 길이 줄었어요. 오늘 모의 발표는 이걸로 해 볼래요.",
+   "en": "Changing the delivery order reduced empty return trips. I think we have our mock pitch."
+  },
+  {
+   "rx": "정보기술대학",
+   "t": "가상 주문 하나를 빼 봤는데 경로가 안 꼬이네요. 이제 예외 상황도 확인해야죠.",
+   "en": "I removed a mock order and the route still works. Time to check more edge cases."
+  },
+  {
+   "rx": "컨벤션센터",
+   "t": "발표 자료 마지막 장은 지도 한 장이면 좋겠어요. 처음 보는 사람도 알아볼 수 있게요.",
+   "en": "One map would make a great last slide, as long as a newcomer can read it."
   }
  ],
  "seasons": [
